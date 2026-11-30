@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /contact.php
 
-Sitemap: https://www.nastudios.ca/sitemap.xml
+Sitemap: https://www.nastudiosphotography.ca/sitemap.xml
