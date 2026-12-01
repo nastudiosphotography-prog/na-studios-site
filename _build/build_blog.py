@@ -1,0 +1,406 @@
+#!/usr/bin/env python3
+"""Builds NA Studios 'Featured Weddings' blog: index + one page per post.
+Usage: python3 build_blog.py <site_dir>
+Posts live in POSTS below; images must already exist in <site>/featured-weddings/<slug>/img/.
+"""
+import json, os, sys, html
+
+SITE = sys.argv[1]
+DOMAIN = "https://www.nastudiosphotography.ca"
+GTAG = """<!-- Google tag (Google Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T9QTSDNK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>"""
+
+BLOG_CSS = """
+.post-hero{min-height:88svh}
+.meta-strip{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;font:500 .74rem/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-top:1.4rem}
+.facts{background:var(--paper-2);padding:clamp(2.2rem,4vw,3.2rem) 0}
+.facts dl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.4rem;margin:0 auto}
+.facts dt{font:600 .64rem/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:.4rem}
+.facts dd{margin:0;font:400 1.3rem/1.2 var(--serif)}
+.story{padding:clamp(3.5rem,8vw,6rem) 0}
+.story .read p{font-size:1.08rem}
+.chapter{margin-top:clamp(3.5rem,7vw,5.5rem)}
+.chapter:first-child{margin-top:0}
+.gal{width:min(1240px,100% - 2rem);margin:2.4rem auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal figure{margin:0}
+.gal figure.wide{grid-column:1/-1}
+.gal img{width:100%;height:auto;background:var(--paper-2)}
+.gal figcaption{font-size:.82rem;color:var(--muted);padding:.55rem .1rem 0}
+.toc{border:1px solid var(--line);padding:1.4rem 1.6rem;margin:2rem 0 0}
+.toc p{font:600 .66rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:.9rem}
+.toc ol{margin:0;padding-left:1.2rem;display:grid;gap:.35rem}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{color:var(--gold-deep)}
+.byline{display:flex;gap:1rem;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1rem 0;margin:2.2rem 0 0;font-size:.9rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.6rem}
+.card{text-decoration:none;display:block;background:#fff0}
+.card .ci{overflow:hidden;aspect-ratio:4/3;background:var(--paper-2)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.04)}
+.card .k{font:600 .66rem/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-deep);margin:1rem 0 .4rem}
+.card h2{font-size:1.9rem;margin:0 0 .5rem}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+.idx-hero{background:var(--ink);color:var(--paper);padding:10rem 0 4rem}
+.idx-hero h1{font-size:clamp(2.8rem,6vw,5rem);margin:.4rem 0 1.2rem}
+.idx-hero p{max-width:60ch;opacity:.85}
+@media(max-width:900px){.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gal{grid-template-columns:1fr}.facts dl{grid-template-columns:1fr}}
+"""
+
+def esc(s): return html.escape(s, quote=True)
+
+def header():
+    return """<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="/" aria-label="NA Studios home"><span class="logo-mark">NA</span><span class="logo-sub">Studios</span></a>
+    <ul>
+      <li><a href="/#portfolio">Portfolio</a></li>
+      <li><a href="/featured-weddings/">Featured Weddings</a></li>
+      <li><a href="/#collections">Collections</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-light" href="/#contact">Check your date</a>
+  </nav>
+</header>"""
+
+def footer():
+    return """<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="/"><span class="logo-mark">NA</span><span class="logo-sub">Studios</span></a>
+      <address>NA Studios · 114 Fair St, Hamilton, ON L9K 0A8<br><a href="mailto:amernabulsiphoto@gmail.com">amernabulsiphoto@gmail.com</a></address>
+    </div>
+    <p><a href="/featured-weddings/">Featured Weddings</a> · <a href="/burlington-wedding-photographer/">Burlington</a> · <a href="/oakville-wedding-photographer/">Oakville</a> · <a href="/niagara-wedding-photographer/">Niagara</a> · <a href="/toronto-wedding-photographer/">Toronto</a><br>&copy; 2026 NA Studios</p>
+  </div>
+</footer>"""
+
+def head(title, desc, url, image, schema, extra_css=""):
+    return f"""<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+{GTAG}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{url}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#14110f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NA Studios">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{image}">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>{BLOG_CSS}{extra_css}</style>
+<script type="application/ld+json">
+{json.dumps(schema, ensure_ascii=False, indent=1)}
+</script>
+</head>"""
+
+# ---------------------------------------------------------------- POSTS
+POSTS = [
+{
+ "slug": "paletta-mansion-wedding-burlington-shady-christine",
+ "title": "Paletta Mansion Wedding in Burlington | Shady & Christine | NA Studios",
+ "h1": "Shady &amp; Christine’s <em>Paletta Mansion</em> wedding in Burlington",
+ "desc": "A summer Paletta Mansion wedding on the Burlington lakefront: getting ready in the 1930s estate, a ceremony overlooking Lake Ontario, and a sunset sparkler exit.",
+ "card": "A summer lakefront wedding at Burlington’s 1930s stone estate, from the bridal suite to a sparkler send-off.",
+ "couple": "Shady & Christine",
+ "venue": "Paletta Mansion",
+ "city": "Burlington",
+ "city_page": "/burlington-wedding-photographer/",
+ "date_iso": "2024-07-20",
+ "date_h": "July 20, 2024",
+ "published": "2026-11-30",
+ "season": "Summer",
+ "hero": 1,  # index into images (1-based, by order of processing)
+ "venue_place": {"@type": "Place", "name": "Paletta Mansion",
+   "address": {"@type": "PostalAddress", "streetAddress": "4250 Lakeshore Rd", "addressLocality": "Burlington", "addressRegion": "ON", "postalCode": "L7L 1A6", "addressCountry": "CA"},
+   "geo": {"@type": "GeoCoordinates", "latitude": 43.3538, "longitude": -79.7539}},
+ # captions / alt text, in processing order
+ "captions": [
+  "Shady and Christine share a kiss after their ceremony with Lake Ontario behind them at Paletta Mansion",
+  "The limestone façade and red front door of Paletta Mansion in Burlington on the wedding morning",
+  "Christine’s lace wedding gown hanging in the window of the Paletta Mansion bridal suite",
+  "Bridal details flat lay with gold heels, rings, perfume and the wedding invitation",
+  "Bridesmaids in matching sage outfits celebrating in the pink Paletta Mansion bridal suite",
+  "The bride’s lace mermaid gown and cathedral train spread across the bridal suite floor",
+  "Bridal portrait in the window light of the Paletta Mansion bridal suite",
+  "Groom portrait in a black tuxedo and gold bow tie inside the mansion’s wood-panelled room",
+  "The groom and groomsmen laughing in the mansion’s wood-panelled library",
+  "The bride stepping out of the front door of Paletta Mansion",
+  "An emotional embrace during the couple’s first look in the Paletta Mansion gardens",
+  "The groom’s reaction during the first look in the gardens",
+  "Couple portrait at the stone balustrade on the Paletta Mansion terrace",
+  "The full wedding party in emerald and black on the garden path at Paletta Mansion",
+  "Bridesmaids in emerald satin gowns with white rose bouquets",
+  "Couple portrait among the ferns in the wooded gardens of the estate",
+  "Portrait on the stone staircase in the Paletta Mansion gardens",
+  "Indoor portrait by the grand staircase inside Paletta Mansion",
+  "Guests gathering on the mansion’s columned verandah before the ceremony",
+  "The bride walking down the aisle toward the lakefront ceremony",
+  "Outdoor wedding ceremony on the lawn overlooking Lake Ontario at Paletta Mansion",
+  "Wide view of the ceremony with guests and the stone mansion behind the couple",
+  "Laughter during the vows at the lakefront ceremony",
+  "The newlyweds celebrating as they walk back up the aisle",
+  "Reception room set for dinner inside Paletta Mansion",
+  "Wedding menu and emerald napkin at the reception place setting",
+  "Couple portrait framed by purple flowers in the estate gardens",
+  "The couple raising a toast at their sweetheart table",
+  "Sunset silhouette of the couple on the Lake Ontario shoreline at Paletta Lakefront Park",
+  "First dance in the mansion’s reception room surrounded by guests",
+  "A dramatic dip to end the first dance",
+  "Sparkler send-off outside Paletta Mansion at the end of the night",
+ ],
+ # chapters: (id, heading, html body, [image numbers])
+ "chapters": [
+  ("venue", "Why couples choose Paletta Mansion",
+   """<p>Paletta Mansion sits on 14 acres of lakefront parkland at 4250 Lakeshore Road in Burlington’s Shoreacres neighbourhood. The house was built around 1930 by Edythe Merriam MacKay, the daughter of Cyrus Birge, from local limestone, and it was saved from possible demolition and restored in 2000 with support from the Paletta family, whose name it now carries.</p>
+<p>For a wedding, that history adds up to something rare in the GTA: an 11,000-square-foot stone estate with original hardwood floors and fireplaces, formal gardens, a wooded Carolinian ravine and an open lawn that runs straight down to Lake Ontario. You can get ready, get married, take portraits and celebrate without ever getting in a car. That is exactly what Shady and Christine did.</p>""",
+   [2]),
+  ("getting-ready", "Getting ready inside the mansion",
+   """<p>The day started in the mansion’s bridal suite, a soft pink room with tall windows and gauzy curtains. That kind of light is a photographer’s dream: it wraps around the dress, the details and every face in the room. Christine’s lace mermaid gown hung in the window while her bridesmaids, in matching sage loungewear, celebrated around her.</p>
+<p>Downstairs, Shady and his groomsmen got ready in one of the mansion’s dark, wood-panelled rooms. The contrast between the two spaces (bright and airy upstairs, moody and warm downstairs) gives the gallery a natural rhythm that we always plan for at Paletta.</p>""",
+   [3, 4, 5, 6, 7, 8, 9]),
+  ("first-look", "A first look in the gardens",
+   """<p>Christine stepped out of the front door of the mansion and into the gardens for a private first look. Doing a first look at Paletta Mansion is one of our favourite recommendations: the paths around the house are quiet, shaded and close by, so you get honest emotion without an audience and still have time for family photos before the ceremony.</p>""",
+   [10, 11, 12]),
+  ("portraits", "Portraits around the estate",
+   """<p>Paletta gives you several completely different looks within a few minutes’ walk. We moved from the stone balustrade on the terrace to the garden path for the wedding party, then into the ferns and stone steps of the wooded garden. The bridesmaids’ emerald satin and the groomsmen’s black tuxedos looked incredible against all that greenery.</p>
+<p>We finished inside by the mansion’s staircase, which is the perfect backup if the weather turns, and the reason we always tell Paletta couples not to worry about rain.</p>""",
+   [13, 14, 15, 16, 17, 18]),
+  ("ceremony", "A lakefront ceremony overlooking Lake Ontario",
+   """<p>Guests gathered on the columned verandah before the ceremony moved out to the lawn above the lake. With the water behind the couple and the stone mansion behind the guests, every angle of a Paletta ceremony tells you exactly where you are.</p>
+<p>The vows were full of laughter, and the walk back up the aisle was pure celebration. Midsummer sun can be harsh by the water, so we positioned ourselves to keep faces evenly lit and used the lake as a bright, clean background.</p>""",
+   [19, 20, 21, 22, 23, 1, 24]),
+  ("reception", "An intimate reception inside the 1930s estate",
+   """<p>Dinner was served inside the mansion, where the reception rooms keep things warm and close. Emerald napkins tied back to the wedding party’s colours. Between courses we slipped out to the gardens for a few more portraits among the flowers before toasts at the sweetheart table.</p>""",
+   [25, 26, 27, 28]),
+  ("sunset", "Sunset on the shoreline and a sparkler send-off",
+   """<p>One of the biggest advantages of Paletta Mansion is that sunset happens right on the property. A short walk takes you down to the rocky shoreline of Lake Ontario, and we stepped away from the party for a few minutes to catch the couple in silhouette against the evening sky.</p>
+<p>Back inside, the first dance ended with a dramatic dip, the dance floor filled up, and the night closed with a sparkler exit outside the mansion.</p>""",
+   [29, 30, 31, 32]),
+ ],
+ "guide": """<h2 id="photo-guide">Paletta Mansion wedding photo guide</h2>
+<p>These are the spots and timing we plan around when photographing a Paletta Mansion wedding:</p>
+<ul class="ticks">
+<li><strong>Front entrance:</strong> the limestone façade, arched window and red door. Best in the morning before the sun swings overhead.</li>
+<li><strong>Bridal suite:</strong> soft window light for the dress, details and getting-ready moments.</li>
+<li><strong>Terrace and balustrade:</strong> classic estate portraits with the lawn and lake behind you.</li>
+<li><strong>Wooded garden and stone steps:</strong> shaded, green and private. Our go-to on bright midday summer dates.</li>
+<li><strong>Lakefront lawn:</strong> where most outdoor ceremonies take place, with Lake Ontario as the backdrop.</li>
+<li><strong>Shoreline:</strong> a short walk for sunset and silhouette portraits during the reception.</li>
+<li><strong>Interior staircase:</strong> the best rain plan on the property.</li>
+</ul>
+<p>Timeline tip: in July the sun sets close to 9 p.m. in Burlington, so plan to step away from dinner for about 15 minutes for golden-hour and sunset photos by the water.</p>
+<h2 id="planning">Planning a Paletta Mansion wedding</h2>
+<p>Paletta suits small-to-mid-size weddings. Venue listings put reception capacity at around 130 guests, with fewer for a seated dinner, so it works best for couples who want an intimate, elegant day rather than a large banquet. Wedding packages typically include exclusive use of the mansion, preferred use of Paletta Lakefront Park during your event, and a bridal suite. Confirm current packages and capacity directly with the venue.</p>
+<p>If you are planning a wedding here, see our <a href="/burlington-wedding-photographer/">Burlington wedding photography guide</a> for more photo locations and permit tips across the city, including Royal Botanical Gardens and Spencer Smith Park.</p>""",
+ "faq": [
+  ("Where is Paletta Mansion?",
+   "Paletta Mansion is at 4250 Lakeshore Road in Burlington, Ontario, on a 14-acre lakefront property in the Shoreacres neighbourhood, overlooking Lake Ontario."),
+  ("How many guests can Paletta Mansion hold for a wedding?",
+   "Venue listings put Paletta Mansion's reception capacity at around 130 guests, with a smaller number for a seated dinner. Check current capacity with the venue when you book."),
+  ("Can you have an outdoor wedding ceremony at Paletta Mansion?",
+   "Yes. Many couples hold their ceremony outdoors on the lawn overlooking Lake Ontario, with the mansion's verandah and interior available as a rain plan."),
+  ("What are the best photo spots at Paletta Mansion?",
+   "The limestone front entrance, the bridal suite windows, the terrace balustrade, the wooded garden and stone steps, the lakefront lawn and the shoreline for sunset are the most popular spots."),
+  ("When is the best time for wedding photos at Paletta Mansion?",
+   "Morning light suits the front of the mansion, the wooded garden works well at midday, and the hour before sunset is best by the lake. In midsummer that is roughly 8 to 9 p.m."),
+  ("Who photographed this Paletta Mansion wedding?",
+   "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Burlington, Oakville, Niagara and the GTA."),
+ ],
+},
+]
+
+def build_post(p, meta):
+    slug = p["slug"]; url = f"{DOMAIN}/featured-weddings/{slug}/"
+    imgs = []
+    for i, m in enumerate(meta):
+        imgs.append(dict(m, cap=p["captions"][i], url=f"{DOMAIN}/featured-weddings/{slug}/img/{m['file']}.webp", rel=f"img/{m['file']}"))
+    hero = imgs[p["hero"] - 1]
+    def fig(n, wide=None):
+        m = imgs[n - 1]
+        w = m["orient"] == "l" if wide is None else wide
+        return (f'<figure class="{"wide" if w else ""}"><img src="{m["rel"]}.webp" srcset="{m["rel"]}-800.webp 800w, {m["rel"]}.webp {m["w"]}w" '
+                f'sizes="(max-width:560px) 100vw, {"1240px" if w else "620px"}" width="{m["w"]}" height="{m["h"]}" loading="lazy" decoding="async" '
+                f'alt="{esc(m["cap"])}"><figcaption>{esc(m["cap"])}</figcaption></figure>')
+    def gallery(nums):
+        # landscapes go full width; portraits pair up
+        out, port = [], []
+        for n in nums:
+            if imgs[n - 1]["orient"] == "p":
+                port.append(n)
+                if len(port) == 2: out += [fig(x, False) for x in port]; port = []
+            else:
+                out.append(fig(n, True))
+        if port: out.append(fig(port[0], True))
+        return '<div class="gal">' + "".join(out) + "</div>"
+
+    chapters_html = ""
+    for cid, h, body, nums in p["chapters"]:
+        chapters_html += f'<section class="chapter" id="{cid}"><div class="read"><h2>{h}</h2>{body}</div>{gallery(nums)}</section>\n'
+    toc = "".join(f'<li><a href="#{cid}">{esc(h)}</a></li>' for cid, h, _, _ in p["chapters"])
+    toc += '<li><a href="#photo-guide">Paletta Mansion wedding photo guide</a></li><li><a href="#planning">Planning a Paletta Mansion wedding</a></li><li><a href="#faq-title">FAQ</a></li>'
+    faq_html = "".join(f'<details{" open" if i == 0 else ""}><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for i, (q, a) in enumerate(p["faq"]))
+
+    schema = {"@context": "https://schema.org", "@graph": [
+      {"@type": "BlogPosting", "@id": url + "#article", "mainEntityOfPage": url,
+       "headline": f"{p['couple']}'s {p['venue']} Wedding in {p['city']}",
+       "description": p["desc"], "datePublished": p["published"], "dateModified": p["published"],
+       "inLanguage": "en-CA", "image": [hero["url"]] + [m["url"] for m in imgs[1:6]],
+       "author": {"@type": "Person", "name": "Amer Nabulsi", "jobTitle": "Wedding Photographer", "worksFor": {"@id": DOMAIN + "/#business"}},
+       "publisher": {"@type": "Organization", "@id": DOMAIN + "/#business", "name": "NA Studios", "url": DOMAIN + "/"},
+       "about": [p["venue_place"], {"@type": "Thing", "name": "Wedding photography"}],
+       "contentLocation": p["venue_place"],
+       "keywords": f"{p['venue']} wedding, {p['venue']} wedding photos, {p['city']} wedding photographer, Lake Ontario wedding, Burlington lakefront wedding",
+       "articleSection": "Featured Weddings"},
+      {"@type": "ImageGallery", "@id": url + "#gallery", "name": f"{p['venue']} wedding photos – {p['couple']}",
+       "associatedMedia": [{"@type": "ImageObject", "contentUrl": m["url"], "caption": m["cap"], "width": m["w"], "height": m["h"],
+                            "creator": {"@type": "Organization", "name": "NA Studios"}, "copyrightHolder": {"@type": "Organization", "name": "NA Studios"},
+                            "creditText": "NA Studios", "contentLocation": p["venue_place"]} for m in imgs]},
+      {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Featured Weddings", "item": DOMAIN + "/featured-weddings/"},
+        {"@type": "ListItem", "position": 3, "name": f"{p['venue']} Wedding – {p['couple']}", "item": url}]},
+      {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]},
+    ]}
+
+    page = head(p["title"], p["desc"], url, hero["url"], schema) + f"""
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{header()}
+<main id="main">
+<section class="loc-hero post-hero" aria-labelledby="page-title">
+  <img src="img/{hero['file']}.webp" srcset="img/{hero['file']}-800.webp 800w, img/{hero['file']}.webp {hero['w']}w" sizes="100vw" width="{hero['w']}" height="{hero['h']}" fetchpriority="high" alt="{esc(hero['cap'])}">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/featured-weddings/">Featured Weddings</a></li><li aria-current="page">{esc(p['venue'])}</li></ol></nav>
+    <p class="eyebrow" style="color:#ebe3d6">Featured wedding · {esc(p['city'])}, Ontario</p>
+    <h1 id="page-title">{p['h1']}</h1>
+    <div class="meta-strip"><span>{esc(p['venue'])}</span><span>{esc(p['city'])}, ON</span><span><time datetime="{p['date_iso']}">{p['date_h']}</time></span><span>Photography: NA Studios</span></div>
+  </div>
+</section>
+
+<section class="facts" aria-label="Wedding details">
+  <dl class="wrap">
+    <div><dt>Venue</dt><dd>{esc(p['venue'])}</dd></div>
+    <div><dt>Location</dt><dd>4250 Lakeshore Rd, {esc(p['city'])}</dd></div>
+    <div><dt>Date</dt><dd>{p['date_h']}</dd></div>
+    <div><dt>Ceremony</dt><dd>Outdoor, overlooking Lake Ontario</dd></div>
+    <div><dt>Photography</dt><dd>NA Studios</dd></div>
+  </dl>
+</section>
+
+<article class="story">
+  <div class="read">
+    <p>Shady and Christine’s summer wedding at Paletta Mansion is everything we love about this Burlington landmark: a 1930s stone estate, gardens that feel miles from the city, and Lake Ontario stretching out past the ceremony lawn. Here is how the day unfolded, plus our photographer’s guide to getting the most out of a Paletta Mansion wedding.</p>
+    <nav class="toc" aria-label="In this story"><p>In this story</p><ol>{toc}</ol></nav>
+    <div class="byline"><span>Photographed and written by <strong>Amer Nabulsi</strong>, NA Studios</span></div>
+  </div>
+{chapters_html}
+  <div class="read chapter">{p['guide']}</div>
+</article>
+
+<section class="faq" aria-labelledby="faq-title">
+  <div class="read">
+    <p class="eyebrow">Questions couples ask</p>
+    <h2 id="faq-title">Paletta Mansion wedding <em>FAQ</em></h2>
+    {faq_html}
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="cta-title">
+  <img src="img/{imgs[28]['file']}-800.webp" alt="" width="800" loading="lazy">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#b0916a">Now booking 2026 · 2027</p>
+    <h2 id="cta-title">Getting married at <em>Paletta Mansion</em>?</h2>
+    <p>We know the light, the timeline and every photo spot on the property. Send us your date and we’ll reply with availability and a full collections guide.</p>
+    <a class="btn btn-light" href="/#contact">Check your date &rarr;</a>
+  </div>
+</section>
+
+<nav class="related wrap" aria-label="More">
+  <p class="eyebrow">Keep exploring</p>
+  <ul>
+    <li><a href="/featured-weddings/">More featured weddings</a></li>
+    <li><a href="{p['city_page']}">{esc(p['city'])} wedding photographer</a></li>
+    <li><a href="/oakville-wedding-photographer/">Oakville wedding photographer</a></li>
+    <li><a href="/niagara-wedding-photographer/">Niagara wedding photographer</a></li>
+  </ul>
+</nav>
+</main>
+{footer()}
+</body>
+</html>
+"""
+    d = os.path.join(SITE, "featured-weddings", slug)
+    open(os.path.join(d, "index.html"), "w").write(page)
+    return dict(slug=slug, url=url, hero=hero, title=f"{p['couple']} · {p['venue']}", card=p["card"], venue=p["venue"], city=p["city"], date_h=p["date_h"], published=p["published"])
+
+def build_index(cards):
+    url = f"{DOMAIN}/featured-weddings/"
+    title = "Featured Weddings | Real Weddings in Burlington, Oakville & the GTA | NA Studios"
+    desc = "Real weddings photographed by NA Studios at venues across Burlington, Oakville, Niagara and the GTA, with venue photo guides and planning tips."
+    schema = {"@context": "https://schema.org", "@graph": [
+      {"@type": "CollectionPage", "@id": url, "url": url, "name": "Featured Weddings", "description": desc, "inLanguage": "en-CA",
+       "isPartOf": {"@id": DOMAIN + "/#website"},
+       "mainEntity": {"@type": "ItemList", "itemListElement": [
+         {"@type": "ListItem", "position": i + 1, "url": c["url"], "name": c["title"]} for i, c in enumerate(cards)]}},
+      {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Featured Weddings", "item": url}]}]}
+    cards_html = "".join(f"""<a class="card" href="/featured-weddings/{c['slug']}/">
+  <div class="ci"><img src="/featured-weddings/{c['slug']}/img/{c['hero']['file']}-800.webp" width="800" height="{round(800*c['hero']['h']/c['hero']['w'])}" loading="lazy" alt="{esc(c['hero']['cap'])}"></div>
+  <p class="k">{esc(c['venue'])} · {esc(c['city'])} · {c['date_h']}</p>
+  <h2>{esc(c['title'])}</h2>
+  <p>{esc(c['card'])}</p>
+</a>""" for c in cards)
+    page = head(title, desc, url, cards[0]["hero"]["url"], schema) + f"""
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{header()}
+<main id="main">
+<section class="idx-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Featured Weddings</li></ol></nav>
+    <p class="eyebrow" style="color:#b0916a">Real weddings · NA Studios</p>
+    <h1>Featured <em>weddings</em></h1>
+    <p>Real weddings we’ve photographed across Burlington, Oakville, Niagara and the GTA. Each story includes the full gallery, the venue’s best photo spots and planning tips for couples getting married there.</p>
+  </div>
+</section>
+<section class="article"><div class="wrap cards">{cards_html}</div></section>
+<section class="cta" aria-labelledby="cta-title">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#b0916a">Now booking 2026 · 2027</p>
+    <h2 id="cta-title">Your wedding could be <em>next</em></h2>
+    <p>Tell us your date and venue and we’ll reply within a day with availability.</p>
+    <a class="btn btn-light" href="/#contact">Check your date &rarr;</a>
+  </div>
+</section>
+</main>
+{footer()}
+</body>
+</html>
+"""
+    open(os.path.join(SITE, "featured-weddings", "index.html"), "w").write(page)
+
+if __name__ == "__main__":
+    cards = []
+    for p in POSTS:
+        meta = json.load(open(f"/home/claude/build/{p['slug'].split('-wedding')[0].replace('-mansion','')}_meta.json"))
+        cards.append(build_post(p, meta))
+    cards.sort(key=lambda c: c["published"], reverse=True)
+    build_index(cards)
+    print("built", [c["slug"] for c in cards])
