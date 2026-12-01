@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
+<!-- Google tag (Google Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T9QTSDNK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wedding Photographer Burlington, Oakville &amp; Niagara | NA Studios</title>
@@ -658,6 +665,9 @@ footer .logo{color:var(--paper);margin-bottom:1.2rem}
     document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
   } else {document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
 
+
+  var inq=document.getElementById('inquiry');
+  if(inq){inq.addEventListener('submit',function(){try{gtag('event','generate_lead',{form_name:'inquiry'});}catch(e){}});}
   document.getElementById('yr').textContent=new Date().getFullYear();
 
   var s=document.getElementById('form-status'),q=location.search;
