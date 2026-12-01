@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Builds NA Studios 'Featured Weddings' blog: index + one page per post.
 Usage: python3 build_blog.py <site_dir>
-Posts live in POSTS below; images must already exist in <site>/featured-weddings/<slug>/img/.
+Posts live in POSTS below (newest can go anywhere; index sorts by "published").
+Each post needs its images in <site>/featured-weddings/<slug>/img/ (WebP, NAME.webp + NAME-800.webp)
+and a meta JSON next to this script: [{"n":orig#, "file":NAME, "w":W, "h":H, "orient":"l"|"p"}, ...] in display order.
+Captions list must match meta order. Chapters reference images by 1-based position.
 """
 import json, os, sys, html
 
@@ -113,6 +116,13 @@ def head(title, desc, url, image, schema, extra_css=""):
 POSTS = [
 {
  "slug": "paletta-mansion-wedding-burlington-shady-christine",
+ "meta": "paletta_meta.json",
+ "address": "4250 Lakeshore Rd, Burlington",
+ "ceremony": "Outdoor, overlooking Lake Ontario",
+ "intro": "Shady and Christine’s summer wedding at Paletta Mansion is everything we love about this Burlington landmark: a 1930s stone estate, gardens that feel miles from the city, and Lake Ontario stretching out past the ceremony lawn. Here is how the day unfolded, plus our photographer’s guide to getting the most out of a Paletta Mansion wedding.",
+ "guide_toc": [("photo-guide", "Paletta Mansion wedding photo guide"), ("planning", "Planning a Paletta Mansion wedding")],
+ "cta_img": 29,
+ "keywords": "Paletta Mansion wedding, Paletta Mansion wedding photos, Burlington wedding photographer, Lake Ontario wedding, Burlington lakefront wedding",
  "title": "Paletta Mansion Wedding in Burlington | Shady & Christine | NA Studios",
  "h1": "Shady &amp; Christine’s <em>Paletta Mansion</em> wedding in Burlington",
  "desc": "A summer Paletta Mansion wedding on the Burlington lakefront: getting ready in the 1930s estate, a ceremony overlooking Lake Ontario, and a sunset sparkler exit.",
@@ -253,7 +263,7 @@ def build_post(p, meta):
     for cid, h, body, nums in p["chapters"]:
         chapters_html += f'<section class="chapter" id="{cid}"><div class="read"><h2>{h}</h2>{body}</div>{gallery(nums)}</section>\n'
     toc = "".join(f'<li><a href="#{cid}">{esc(h)}</a></li>' for cid, h, _, _ in p["chapters"])
-    toc += '<li><a href="#photo-guide">Paletta Mansion wedding photo guide</a></li><li><a href="#planning">Planning a Paletta Mansion wedding</a></li><li><a href="#faq-title">FAQ</a></li>'
+    toc += "".join(f'<li><a href="#{i}">{esc(t)}</a></li>' for i, t in p["guide_toc"]) + '<li><a href="#faq-title">FAQ</a></li>'
     faq_html = "".join(f'<details{" open" if i == 0 else ""}><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for i, (q, a) in enumerate(p["faq"]))
 
     schema = {"@context": "https://schema.org", "@graph": [
@@ -265,7 +275,7 @@ def build_post(p, meta):
        "publisher": {"@type": "Organization", "@id": DOMAIN + "/#business", "name": "NA Studios", "url": DOMAIN + "/"},
        "about": [p["venue_place"], {"@type": "Thing", "name": "Wedding photography"}],
        "contentLocation": p["venue_place"],
-       "keywords": f"{p['venue']} wedding, {p['venue']} wedding photos, {p['city']} wedding photographer, Lake Ontario wedding, Burlington lakefront wedding",
+       "keywords": p.get("keywords", f"{p['venue']} wedding, {p['venue']} wedding photos, {p['city']} wedding photographer"),
        "articleSection": "Featured Weddings"},
       {"@type": "ImageGallery", "@id": url + "#gallery", "name": f"{p['venue']} wedding photos – {p['couple']}",
        "associatedMedia": [{"@type": "ImageObject", "contentUrl": m["url"], "caption": m["cap"], "width": m["w"], "height": m["h"],
@@ -296,16 +306,16 @@ def build_post(p, meta):
 <section class="facts" aria-label="Wedding details">
   <dl class="wrap">
     <div><dt>Venue</dt><dd>{esc(p['venue'])}</dd></div>
-    <div><dt>Location</dt><dd>4250 Lakeshore Rd, {esc(p['city'])}</dd></div>
+    <div><dt>Location</dt><dd>{esc(p['address'])}</dd></div>
     <div><dt>Date</dt><dd>{p['date_h']}</dd></div>
-    <div><dt>Ceremony</dt><dd>Outdoor, overlooking Lake Ontario</dd></div>
+    <div><dt>Ceremony</dt><dd>{esc(p['ceremony'])}</dd></div>
     <div><dt>Photography</dt><dd>NA Studios</dd></div>
   </dl>
 </section>
 
 <article class="story">
   <div class="read">
-    <p>Shady and Christine’s summer wedding at Paletta Mansion is everything we love about this Burlington landmark: a 1930s stone estate, gardens that feel miles from the city, and Lake Ontario stretching out past the ceremony lawn. Here is how the day unfolded, plus our photographer’s guide to getting the most out of a Paletta Mansion wedding.</p>
+    <p>{p['intro']}</p>
     <nav class="toc" aria-label="In this story"><p>In this story</p><ol>{toc}</ol></nav>
     <div class="byline"><span>Photographed and written by <strong>Amer Nabulsi</strong>, NA Studios</span></div>
   </div>
@@ -316,17 +326,17 @@ def build_post(p, meta):
 <section class="faq" aria-labelledby="faq-title">
   <div class="read">
     <p class="eyebrow">Questions couples ask</p>
-    <h2 id="faq-title">Paletta Mansion wedding <em>FAQ</em></h2>
+    <h2 id="faq-title">{esc(p['venue'])} wedding <em>FAQ</em></h2>
     {faq_html}
   </div>
 </section>
 
 <section class="cta" aria-labelledby="cta-title">
-  <img src="img/{imgs[28]['file']}-800.webp" alt="" width="800" loading="lazy">
+  <img src="img/{imgs[p['cta_img']-1]['file']}-800.webp" alt="" width="800" loading="lazy">
   <div class="wrap">
     <p class="eyebrow" style="color:#b0916a">Now booking 2026 · 2027</p>
-    <h2 id="cta-title">Getting married at <em>Paletta Mansion</em>?</h2>
-    <p>We know the light, the timeline and every photo spot on the property. Send us your date and we’ll reply with availability and a full collections guide.</p>
+    <h2 id="cta-title">Getting married at <em>{esc(p['venue'])}</em>?</h2>
+    <p>We know the light, the timeline and the best photo spots at {esc(p['venue'])}. Send us your date and we’ll reply with availability and a full collections guide.</p>
     <a class="btn btn-light" href="/#contact">Check your date &rarr;</a>
   </div>
 </section>
@@ -399,7 +409,7 @@ def build_index(cards):
 if __name__ == "__main__":
     cards = []
     for p in POSTS:
-        meta = json.load(open(f"/home/claude/build/{p['slug'].split('-wedding')[0].replace('-mansion','')}_meta.json"))
+        meta = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), p["meta"])))
         cards.append(build_post(p, meta))
     cards.sort(key=lambda c: c["published"], reverse=True)
     build_index(cards)
