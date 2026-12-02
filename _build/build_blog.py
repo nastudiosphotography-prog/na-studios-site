@@ -238,6 +238,126 @@ POSTS = [
    "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Burlington, Oakville, Niagara and the GTA."),
  ],
 },
+{
+ "slug": "vieni-estates-wedding-niagara-claire-raf",
+ "meta": "vieni_meta.json",
+ "address": "4553 Fly Rd, Beamsville (Lincoln)",
+ "ceremony": "Outdoor, beside the pond",
+ "intro": "Claire and Raf’s late-summer wedding at Vieni Estates had everything couples come to Niagara wine country for: vineyard rows on every side, a pondside ceremony under a wooden pergola, and a reception inside a restored post-and-beam barn. Here is how their day unfolded, plus our photographer’s guide to getting the most out of a Vieni Estates wedding in Beamsville.",
+ "guide_toc": [("photo-guide", "Vieni Estates wedding photo guide"), ("planning", "Planning a Vieni Estates wedding")],
+ "cta_img": 29,
+ "keywords": "Vieni Estates wedding, Vieni Estates wedding photos, Legacy Hall Vieni Estates, Beamsville winery wedding, Niagara winery wedding photographer, Niagara vineyard wedding",
+ "title": "Vieni Estates Wedding in Niagara | Claire & Raf | NA Studios",
+ "h1": "Claire &amp; Raf’s <em>Vieni Estates</em> winery wedding in Niagara",
+ "desc": "A late-summer Vieni Estates winery wedding in Beamsville: a pondside ceremony under a pergola, vineyard portraits and a reception in the restored Legacy Hall barn.",
+ "card": "A Niagara winery wedding with a pondside ceremony, portraits in the vines and a party in a restored post-and-beam barn.",
+ "couple": "Claire & Raf",
+ "venue": "Vieni Estates",
+ "city": "Beamsville",
+ "city_page": "/niagara-wedding-photographer/",
+ "date_iso": "2024-09-20",
+ "date_h": "September 20, 2024",
+ "published": "2026-12-02",
+ "season": "Late summer",
+ "hero": 1,
+ "venue_place": {"@type": "Place", "name": "Vieni Estates",
+   "address": {"@type": "PostalAddress", "streetAddress": "4553 Fly Road", "addressLocality": "Beamsville", "addressRegion": "ON", "addressCountry": "CA"}},
+ "captions": [
+  "Claire and Raf kiss under the wooden pergola beside the pond at their Vieni Estates wedding ceremony",
+  "The driveway and white estate buildings at Vieni Estates in Beamsville on the wedding day",
+  "The Vieni Wine & Spirits sign at the entrance to the Niagara estate",
+  "The wood-panelled wine shop at Vieni Estates lined with bottles",
+  "The wedding dress hanging beneath a skylight on the wedding morning",
+  "Bridal details with the invitation, rings, heels and a dried-flower bouquet",
+  "Bridesmaids in white robes raising a toast with their feet in the pool",
+  "The bride in heart-shaped sunglasses enjoying a drink poolside",
+  "Groom portrait in a navy suit adjusting his cufflinks against a barn-board wall",
+  "The groom and groomsmen in navy suits and sunglasses",
+  "Bridesmaids in green gowns helping the bride into her dress",
+  "The lace train of the wedding gown spread across a hardwood floor",
+  "The first look outside a grey barn-board building at Vieni Estates",
+  "The groom’s smile as he turns around during the first look",
+  "Black-and-white embrace after the first look",
+  "The full wedding party in navy and green in front of the estate’s iron gates",
+  "The wedding party laughing together at Vieni Estates",
+  "Couple portrait between the vineyard rows at Vieni Estates",
+  "The couple in front of red barn doors with white cross-bracing",
+  "Playful portrait at the concrete tasting bar with Vieni wines on display",
+  "A kiss in the barrel cellar lit in blue",
+  "Wide view of the outdoor ceremony with guests on white chairs and vineyards beyond",
+  "The bride being escorted down the grass aisle",
+  "The couple and officiant under the pergola with the pond and wine barrels behind them",
+  "The ring exchange during the pondside ceremony",
+  "The newlyweds walking back up the aisle after the ceremony",
+  "Round tables set for dinner under the timber trusses of the Legacy Hall",
+  "Pillar candles glowing in the brick fireplace at the reception",
+  "The couple on a pink velvet sofa in the vineyard",
+  "Aerial view of the couple between the vineyard rows",
+  "The couple’s grand entrance into the Legacy Hall",
+  "A dip at the end of the first dance in black and white",
+  "Guests gathered for a big group photo inside the barn",
+  "The dance floor under coloured lights at the end of the night",
+ ],
+ "chapters": [
+  ("venue", "Why couples choose Vieni Estates",
+   """<p>Vieni Estates sits on a 240-acre property on the Vinemount Ridge, on the edge of the Niagara Escarpment at 4553 Fly Road in Beamsville, in the Town of Lincoln. The estate’s name means “come” in Italian, and the winery says it was named one of the top ten wineries in Canada at the 2024 National Wine Awards of Canada.</p>
+<p>For weddings, the heart of the property is the Legacy Hall: according to the venue, a barn more than 170 years old that was relocated to the estate, then restored and modernized, with original wood, chandeliers and a concrete bar. Add vineyard rows, several ponds and both indoor and outdoor ceremony options, and you can get married, take portraits and celebrate without leaving the estate. That is exactly what Claire and Raf did.</p>""",
+   [2, 3, 4]),
+  ("getting-ready", "A relaxed, sunny morning",
+   """<p>The morning started slowly, which is always a good sign. Claire’s dress hung under a skylight while her details waited on the table: the invitation, rings, heels and a dried-flower bouquet with pampas and wheat tones that set the palette for the whole day.</p>
+<p>Before hair and gowns, the bridesmaids slipped into white robes and sat with their feet in the pool, drinks in hand, while Claire relaxed poolside in heart-shaped sunglasses. Raf and his groomsmen got ready in navy suits, and the barn-board walls made a clean, textured backdrop for his portraits.</p>
+<p>Then it was time for the gown. The bridesmaids, in mismatched shades of green, helped Claire into her dress, and we finished with the lace train spread across the hardwood floor.</p>""",
+   [5, 6, 7, 8, 9, 10, 11, 12]),
+  ("first-look", "A first look before the ceremony",
+   """<p>Claire and Raf chose a first look, and we set it up outside one of the estate’s grey barn-board buildings, where the light is soft and even and nobody walks through the frame. Raf’s reaction when he turned around says it all. A first look also frees up time before the ceremony, which matters at a winery where you will want time in the vines.</p>""",
+   [13, 14, 15]),
+  ("portraits", "Portraits in the vines, the barn and the cellar",
+   """<p>Vieni gives you a remarkable range of looks within a few minutes’ walk. We started with the full wedding party in front of the iron gates, navy suits next to green gowns, then let everyone loosen up for the laughing shots that always end up being favourites.</p>
+<p>From there we took Claire and Raf into the vineyard rows, past a set of red barn doors, and inside to the concrete tasting bar, where a playful portrait with the wine display behind them felt very much like the two of them. We finished in the barrel cellar, where the blue lighting turned a quick stop into one of the most dramatic frames of the day.</p>""",
+   [16, 17, 18, 19, 20, 21]),
+  ("ceremony", "A pondside ceremony under the pergola",
+   """<p>The ceremony took place outdoors on the lawn, with guests seated on white chairs along a grass aisle that led to a wooden pergola beside one of the estate’s ponds. Wine barrels topped with pampas grass framed the platform, and vineyards stretched out behind the guests.</p>
+<p>Claire was escorted down the aisle, the ring exchange was full of smiles, and the first kiss came with the pond as a backdrop. On an overcast late-summer afternoon the light was soft and flattering, which kept faces evenly lit from every angle.</p>""",
+   [22, 23, 24, 25, 1, 26]),
+  ("reception", "Dinner in the Legacy Hall",
+   """<p>The reception moved inside the Legacy Hall, where round tables sat beneath the barn’s timber trusses and chandeliers. Pillar candles filled the brick fireplace, and dried florals tied the décor back to Claire’s bouquet.</p>
+<p>Before the entrances we stepped back out for a few more portraits: a pink velvet sofa set up in the vineyard, and an aerial view of the couple between the vine rows. Back inside, Claire and Raf made a grand entrance and finished their first dance with a dip.</p>""",
+   [27, 28, 29, 30, 31, 32]),
+  ("party", "A packed dance floor",
+   """<p>Before the party took over, we gathered everyone for a big group photo from above inside the barn. After that the lights changed colour, the dance floor filled, and the night belonged to Claire, Raf and their guests.</p>""",
+   [33, 34]),
+ ],
+ "guide": """<h2 id="photo-guide">Vieni Estates wedding photo guide</h2>
+<p>These are the spots and timing we plan around when photographing a wedding at Vieni Estates:</p>
+<ul class="ticks">
+<li><strong>Entrance and estate sign:</strong> the white buildings and the Vieni Wine &amp; Spirits sign give you an instant sense of place for the gallery.</li>
+<li><strong>Barn-board walls:</strong> clean, neutral texture for groom portraits and a private first look.</li>
+<li><strong>Iron gates:</strong> a strong, symmetrical backdrop for the full wedding party.</li>
+<li><strong>Vineyard rows:</strong> the signature Niagara shot. Best in the last hour before sunset, when the light runs low along the rows.</li>
+<li><strong>Red barn doors:</strong> a bold pop of colour for a quick couple portrait.</li>
+<li><strong>Tasting bar and barrel cellar:</strong> indoor options with character, and the best plan if the weather turns.</li>
+<li><strong>Pond and pergola:</strong> where outdoor ceremonies can look out over the water, with barrels and florals framing the couple.</li>
+<li><strong>Legacy Hall fireplace and trusses:</strong> warm, candlelit reception photos and a great spot for the sweetheart table.</li>
+</ul>
+<p>Timeline tip: in late September the sun sets a little after 7 p.m. in Niagara, so plan to step away from dinner for 15 to 20 minutes for golden-hour portraits in the vines.</p>
+<h2 id="planning">Planning a Vieni Estates wedding</h2>
+<p>Vieni suits couples who want a true wine-country day in one place. Venue listings put guest counts at roughly 75 to 200, the estate offers both indoor and outdoor ceremony options, and catering and bar service are handled in-house according to wedding directories. There is also an on-site guest house with suites, which listings say includes a pool. Confirm current packages, capacity and pricing directly with the venue.</p>
+<p>Beamsville is an easy drive from Burlington and Oakville, and because everything happens on one property, there is no travel time between getting ready, the ceremony and the reception. For more Niagara photo locations, winery photo-pass rules and planning tips, see our <a href="/niagara-wedding-photographer/">Niagara wine country wedding photography guide</a>.</p>""",
+ "faq": [
+  ("Where is Vieni Estates?",
+   "Vieni Estates is at 4553 Fly Road in Beamsville, in the Town of Lincoln, Ontario. The 240-acre estate sits on the Vinemount Ridge on the edge of the Niagara Escarpment."),
+  ("How many guests can Vieni Estates hold for a wedding?",
+   "Wedding directory listings put Vieni Estates at roughly 75 to 200 guests. Check current capacity for your ceremony and reception with the venue when you book."),
+  ("What is the Legacy Hall at Vieni Estates?",
+   "The Legacy Hall is the estate's event space. According to the venue, it is a barn more than 170 years old that was relocated to the property, then restored and modernized, with original wood, chandeliers and a concrete bar."),
+  ("Can you have an outdoor wedding ceremony at Vieni Estates?",
+   "Yes. The venue offers indoor and outdoor ceremony options. Claire and Raf were married outdoors under a wooden pergola beside one of the estate's ponds."),
+  ("What are the best photo spots at Vieni Estates?",
+   "The vineyard rows, the pond and pergola, the iron gates, the red barn doors, the tasting bar, the barrel cellar and the Legacy Hall fireplace are our favourite spots on the property."),
+  ("Who photographed this Vieni Estates wedding?",
+   "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Niagara wine country, Burlington, Oakville and the GTA."),
+ ],
+},
 ]
 
 def build_post(p, meta):
