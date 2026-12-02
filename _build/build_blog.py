@@ -358,6 +358,125 @@ POSTS = [
    "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Niagara wine country, Burlington, Oakville and the GTA."),
  ],
 },
+{
+ "slug": "credit-valley-golf-club-wedding-mississauga-tomson-caitlin",
+ "meta": "creditvalley_meta.json",
+ "address": "2500 Old Carriage Rd, Mississauga",
+ "ceremony": "Outdoor, overlooking the Credit River valley",
+ "intro": "Tomson and Caitlin’s summer wedding at Credit Valley Golf and Country Club showed off one of the most surprising settings in Mississauga: a deep, tree-lined river valley minutes from the city, with fairways, willows and the Credit River spread out below the ceremony lawn. Here is how their day unfolded, plus our photographer’s guide to getting the most out of a Credit Valley Golf Club wedding.",
+ "guide_toc": [("photo-guide", "Credit Valley Golf Club wedding photo guide"), ("planning", "Planning a Credit Valley Golf Club wedding")],
+ "cta_img": 2,
+ "keywords": "Credit Valley Golf Club wedding, Credit Valley Golf and Country Club wedding photos, Mississauga golf club wedding, Mississauga wedding photographer, Credit River valley wedding, Mississauga outdoor wedding ceremony",
+ "title": "Credit Valley Golf Club Wedding, Mississauga | Tomson & Caitlin",
+ "h1": "Tomson &amp; Caitlin’s <em>Credit Valley Golf Club</em> wedding in Mississauga",
+ "desc": "A summer Credit Valley Golf and Country Club wedding in Mississauga: a ceremony above the Credit River valley, willow-tree portraits and a lively clubhouse reception.",
+ "card": "A summer golf club wedding in Mississauga with a ceremony above the Credit River valley, portraits under the willows and a packed dance floor.",
+ "couple": "Tomson & Caitlin",
+ "venue": "Credit Valley Golf Club",
+ "city": "Mississauga",
+ "city_page": "/mississauga-wedding-photographer/",
+ "date_iso": "2024-08-03",
+ "date_h": "August 3, 2024",
+ "published": "2026-12-02",
+ "season": "Summer",
+ "hero": 1,
+ "venue_place": {"@type": "Place", "name": "Credit Valley Golf and Country Club",
+   "address": {"@type": "PostalAddress", "streetAddress": "2500 Old Carriage Road", "addressLocality": "Mississauga", "addressRegion": "ON", "postalCode": "L5C 1Y7", "addressCountry": "CA"}},
+ "captions": [
+  "Tomson and Caitlin kiss under a floral arch above the Credit River valley at their Credit Valley Golf Club wedding ceremony",
+  "View over the Credit River and the golf course from the top of the valley at Credit Valley Golf and Country Club",
+  "Candle-style chandeliers hanging from the wood-panelled ceiling of the Credit Valley clubhouse",
+  "The bride in a white robe beside her wedding dress hanging in a tall window, with her small white dog at her feet",
+  "The bride laughing as she lifts her small white dog on the wedding morning",
+  "The bridesmaids in matching pink robes raising a toast outside on the wedding morning",
+  "Groom detail: fastening his watch with a pink tie and navy vest",
+  "Groom portrait in a navy suit adjusting his pink tie by the window",
+  "The bridesmaids in mauve and blue gowns reacting as they see the bride in her dress",
+  "The bride in her lace gown and long train in the window light",
+  "The bride at the top of the clubhouse stairs as the groom waits for the first look",
+  "The groom’s smile as he turns to see the bride during the first look",
+  "The wedding party in navy suits and mauve gowns along the tree line at Credit Valley",
+  "The couple hand in hand on a path beside a stone wall in the wooded valley",
+  "A black-and-white moment of the couple in a golf cart among the trees",
+  "The couple walking in front of a curtain of willow branches on the golf course",
+  "An embrace framed by willow leaves in the Credit River valley",
+  "The bride seated on the lawn with her gown and pink bouquets spread around her",
+  "The bride walking toward the outdoor ceremony along the brick path",
+  "Wide view of the outdoor ceremony on the lawn with guests on white chairs and the valley beyond",
+  "Exchanging vows under the floral arch with the valley and golf course behind them",
+  "A dip in the aisle as the newlyweds walk back through their guests",
+  "The bride raising her bouquet in celebration after the ceremony",
+  "A pink wedding cake with a gold Mr & Mrs topper above a tiered dessert tower",
+  "Guests filling the clubhouse reception room under the wood-beamed ceiling",
+  "Red and yellow lion dancers performing in front of the newlyweds at the reception",
+  "The newlyweds and guests posing with the two lion dancers and their red banners",
+  "The groom giving a speech at the head table",
+  "First dance in the clubhouse reception room",
+  "The couple and their wedding party raising a toast at the head table",
+  "The wedding party on the terrace above the Credit River valley in the evening",
+  "Sunset silhouette of the couple against the evening sky at Credit Valley",
+  "Evening portrait of the newlyweds back under the floral ceremony arch",
+  "The newlyweds dancing with their guests at the end of the night",
+ ],
+ "chapters": [
+  ("venue", "Why couples choose Credit Valley Golf and Country Club",
+   """<p>Credit Valley Golf and Country Club sits at 2500 Old Carriage Road in Mississauga, tucked into the natural contours of the Credit River valley. According to the club, golf arrived here in 1930 with six holes at the summer residence of Ontario Lieutenant Governor W.D. Ross. Renowned Canadian architect Stanley Thompson later expanded it to nine, the course reached eighteen holes in 1954, and the layout played today was shaped by Robbie Robinson after the club bought the valley lands in 1969.</p>
+<p>For a wedding, that history adds up to something you rarely find this close to the city: a private club with the Credit River winding through the property, mature trees framing every hole and big views from the top of the valley. You can hold the ceremony outdoors, take portraits across the grounds and move straight into the clubhouse for dinner. That is exactly what Tomson and Caitlin did.</p>""",
+   [2]),
+  ("getting-ready", "A bright, playful morning",
+   """<p>The morning started in a bright room with tall patterned windows, where Caitlin’s gown hung in the light and her small white dog kept her company. There were laughs before there was any hair and makeup, and that set the tone for the whole day.</p>
+<p>The bridesmaids, in matching pink robes, raised a toast outside before changing, while Tomson got ready in a navy suit and pink tie. Soft window light kept his portraits simple and clean. Then came one of our favourite moments of any wedding morning: the bridesmaids, now in mauve and blue gowns, seeing Caitlin in her dress for the first time.</p>""",
+   [4, 5, 6, 7, 8, 9, 10]),
+  ("first-look", "A first look outside the clubhouse",
+   """<p>Tomson and Caitlin chose a first look at the club. Caitlin appeared at the top of the clubhouse stairs while Tomson waited below with his back turned, bouquet in hand. The garden paths and flagstone patio around the clubhouse are quiet before guests arrive, so the moment stayed private, and his smile when he turned around says everything.</p>""",
+   [11, 12]),
+  ("portraits", "Portraits in the valley and under the willows",
+   """<p>The best part of photographing at Credit Valley is how quickly the scenery changes. We started with the wedding party along the tree line at the top of the valley, navy suits next to mauve gowns, then headed down into the greenery with Tomson and Caitlin.</p>
+<p>A stone-walled path through the trees, a quick ride in a golf cart and a stand of weeping willows gave us three completely different looks in a short time. The willows were the highlight: the hanging branches act like a soft green curtain and make every frame feel private, even on a busy wedding day. We finished with Caitlin seated on the lawn, her gown and bouquets spread out across the grass.</p>""",
+   [13, 14, 15, 16, 17, 18]),
+  ("ceremony", "An outdoor ceremony above the Credit River valley",
+   """<p>The ceremony took place on the lawn, with guests seated on white chairs along a grass aisle that led to a white floral arch. Behind the couple, the land dropped away into the valley, with fairways, trees and the river stretching into the distance. Caitlin made her way to the aisle along a brick path, and the vows under the arch were full of smiles.</p>
+<p>The overcast sky was a gift: it kept the light soft and even, so faces stayed bright without harsh shadows. The first kiss under the arch, a dip in the aisle and Caitlin’s bouquet raised high on the way back up made for a joyful finish.</p>""",
+   [19, 20, 21, 1, 22, 23]),
+  ("reception", "A lively reception in the clubhouse",
+   """<p>The reception moved into the clubhouse, where chandeliers hang from a warm wood-panelled ceiling and a wall of windows looks out over the trees. A pink cake with a gold Mr &amp; Mrs topper sat above a tiered dessert tower.</p>
+<p>Then came one of the most energetic moments of the night: two lion dancers, one red and one yellow, performed in front of the newlyweds, with a heart of red rose petals laid out on the floor. Everyone wanted a photo with them afterwards. Speeches, the first dance and a toast from the head table followed, with plenty of laughter and a few happy tears.</p>""",
+   [3, 25, 24, 26, 27, 28, 29, 30]),
+  ("evening", "Evening light and a packed dance floor",
+   """<p>As the evening came on, we stepped back outside with the wedding party for one more photo above the valley, then caught Tomson and Caitlin in silhouette against the sky after sunset. A final portrait back under the ceremony arch closed out the outdoor photos.</p>
+<p>Inside, the lights changed colour, the dance floor filled up, and the night belonged to the newlyweds and their guests.</p>""",
+   [31, 32, 33, 34]),
+ ],
+ "guide": """<h2 id="photo-guide">Credit Valley Golf Club wedding photo guide</h2>
+<p>These are the spots and timing we plan around when photographing a wedding at Credit Valley Golf and Country Club:</p>
+<ul class="ticks">
+<li><strong>Clubhouse stairs and patio:</strong> a natural stage for a first look, with gardens on both sides.</li>
+<li><strong>Top of the valley:</strong> the signature view over the fairways and the Credit River. Ideal for the full wedding party.</li>
+<li><strong>Ceremony lawn:</strong> where outdoor ceremonies can look out over the valley, so every wide shot tells you exactly where you are.</li>
+<li><strong>Willow trees:</strong> soft, private and green. Our go-to for romantic couple portraits.</li>
+<li><strong>Wooded paths and stone walls:</strong> shaded options that work well in bright midday sun.</li>
+<li><strong>Golf cart:</strong> a fun way to cover more of the course quickly, and a playful photo in itself.</li>
+<li><strong>Clubhouse reception room:</strong> wood-panelled ceiling, chandeliers and big windows for warm reception photos.</li>
+</ul>
+<p>Timeline tip: in early August the sun sets around 8:30 p.m. in Mississauga, so plan to step away from the reception for 15 to 20 minutes for evening portraits and a sunset silhouette at the top of the valley. Because this is a working golf course, confirm with the club where and when you can take photos on the grounds.</p>
+<h2 id="planning">Planning a Credit Valley Golf Club wedding</h2>
+<p>Credit Valley suits couples who want a ceremony, portraits and reception in one place, with a natural setting that feels far from the city. Wedding directory listings put capacity at roughly 50 to 225 guests, with indoor and outdoor space, and the club has published wedding catering packages. Confirm current packages, capacity and pricing directly with the club.</p>
+<p>The club sits in the heart of Mississauga, an easy drive from Oakville, Burlington and Toronto, and having everything on one property means no travel time between the ceremony and the reception. For more Mississauga photo locations, permit tips and planning advice, see our <a href="/mississauga-wedding-photographer/">Mississauga wedding photography guide</a>.</p>""",
+ "faq": [
+  ("Where is Credit Valley Golf and Country Club?",
+   "Credit Valley Golf and Country Club is at 2500 Old Carriage Road in Mississauga, Ontario, set within the Credit River valley."),
+  ("How many guests can Credit Valley Golf Club hold for a wedding?",
+   "Wedding directory listings put Credit Valley Golf and Country Club at roughly 50 to 225 guests. Check current capacity for your ceremony and reception with the club when you book."),
+  ("Can you have an outdoor wedding ceremony at Credit Valley Golf Club?",
+   "Yes. Tomson and Caitlin were married outdoors on the lawn under a floral arch, with the Credit River valley and golf course behind them. Confirm current ceremony options and a rain plan with the club."),
+  ("What is the history of Credit Valley Golf and Country Club?",
+   "According to the club, golf began here in 1930 with six holes at the summer residence of Lieutenant Governor W.D. Ross. Stanley Thompson expanded it to nine holes, it reached eighteen in 1954, and the current layout was shaped by Robbie Robinson after the club bought the valley lands in 1969."),
+  ("What are the best photo spots at Credit Valley Golf Club?",
+   "The view from the top of the valley, the ceremony lawn, the weeping willows, the wooded paths and stone walls, the clubhouse stairs and the wood-panelled reception room are our favourite spots."),
+  ("Who photographed this Credit Valley Golf Club wedding?",
+   "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Mississauga, Oakville, Burlington, Niagara and the GTA."),
+ ],
+},
 ]
 
 def build_post(p, meta):
