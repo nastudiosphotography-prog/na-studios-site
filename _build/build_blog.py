@@ -477,6 +477,124 @@ POSTS = [
    "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Mississauga, Oakville, Burlington, Niagara and the GTA."),
  ],
 },
+{
+ "slug": "mississauga-convention-centre-wedding-diana-azzam",
+ "meta": "mississaugacc_meta.json",
+ "address": "75 Derry Rd W, Mississauga",
+ "ceremony": "Church ceremony",
+ "intro": "Diana and Azzam’s June wedding ended at the Mississauga Convention Centre, in a ballroom dressed in black linens, white roses and orchids, with a white dance floor, cold sparks and low fog for their first dance. Before that came a bright morning at home, a church ceremony, a confetti exit and windswept portraits on the lakefront. Here is how their day unfolded, plus our photographer’s guide to getting great photos at a Mississauga Convention Centre wedding.",
+ "guide_toc": [("photo-guide", "Mississauga Convention Centre wedding photo guide"), ("planning", "Planning a Mississauga Convention Centre wedding")],
+ "cta_img": 31,
+ "keywords": "Mississauga Convention Centre wedding, Mississauga Convention Centre wedding photos, Mississauga banquet hall wedding, Mississauga ballroom wedding, Mississauga wedding photographer, large wedding venue Mississauga",
+ "title": "Mississauga Convention Centre Wedding | Diana & Azzam",
+ "h1": "Diana &amp; Azzam’s <em>Mississauga Convention Centre</em> wedding",
+ "desc": "A June Mississauga Convention Centre wedding: a black-and-white ballroom full of white florals, a church ceremony, lakefront portraits and a first dance in cold sparks.",
+ "card": "A black-and-white ballroom wedding in Mississauga with white roses and orchids, lakefront portraits and a first dance in cold sparks and fog.",
+ "couple": "Diana & Azzam",
+ "venue": "Mississauga Convention Centre",
+ "city": "Mississauga",
+ "city_page": "/mississauga-wedding-photographer/",
+ "date_iso": "2024-06-08",
+ "date_h": "June 8, 2024",
+ "published": "2026-12-09",
+ "season": "Summer",
+ "hero": 1,
+ "venue_place": {"@type": "Place", "name": "Mississauga Convention Centre",
+   "address": {"@type": "PostalAddress", "streetAddress": "75 Derry Road West", "addressLocality": "Mississauga", "addressRegion": "ON", "postalCode": "L5W 1G3", "addressCountry": "CA"}},
+ "captions": [
+  "Diana and Azzam’s first dance surrounded by cold sparks and low fog at their Mississauga Convention Centre wedding",
+  "The newlyweds outside the columned entrance of the Mississauga Convention Centre beside a white Rolls-Royce",
+  "The Mississauga Convention Centre ballroom set with black linens, white florals, crystal chandeliers and a white dance floor",
+  "Bridal shoes resting on the veil, with Arabic calligraphy stitched into the tulle",
+  "The bride’s cascading bouquet of white orchids and roses",
+  "The bride stepping into her gown in soft window light on the wedding morning",
+  "The bride at the window with her long cathedral train spread across the floor",
+  "Bridal portrait with the sheer veil and the white orchid bouquet",
+  "The bride on a staircase wrapped in white flowers and greenery",
+  "Groom detail: straightening his black bow tie",
+  "The groom and groomsmen stacking hands in a circle, photographed from below",
+  "The groom and his groomsmen in black tuxedos lined up outside on the wedding morning",
+  "The groomsmen spraying champagne in celebration before the ceremony",
+  "A white Rolls-Royce waiting for the couple, shot in black and white",
+  "The front steps and twin towers of the church where Diana and Azzam were married",
+  "The bride walking down the aisle past pews lined with white flowers",
+  "An emotional moment for the groom at the front of the church, in black and white",
+  "The church aisle reflected in the polished floor beneath the crucifix",
+  "The bride’s cathedral-length veil spread across the church floor, with the calligraphy visible in the tulle",
+  "The couple holding hands at the altar during the ceremony",
+  "The first kiss at the altar as the clergy look on",
+  "The newlyweds leaving the church through a shower of confetti, in black and white",
+  "A close lakefront portrait of the couple against the grey water",
+  "The couple embracing at the end of a wide concrete pier on the lake",
+  "The couple with members of their wedding party on the pier, with a red-and-white lighthouse behind them",
+  "A dramatic portrait of the newlyweds beside a marina under a stormy sky",
+  "A place setting with a silver charger, black napkin and a menu tied with a white ribbon",
+  "A long table lined with low white roses and candles in the ballroom",
+  "The groom kneeling to take the bride’s hand beside the tall white wedding cake",
+  "The newlyweds’ grand entrance onto the white dance floor",
+  "A dramatic first-dance dip in front of the white floral backdrop and cold sparks",
+  "The newlyweds raising a toast at the head table",
+  "A group photo of the couple with all of their guests on the dance floor",
+  "The bride dancing with her guests under coloured party lights",
+ ],
+ "chapters": [
+  ("venue", "Why couples choose the Mississauga Convention Centre",
+   """<p>The Mississauga Convention Centre sits at 75 Derry Road West in Mississauga. Venue listings describe it as a family-owned and operated facility that opened in 1999, with roughly 30,000 square feet of pillar-free event space that can be divided into seven function rooms, from large ballroom combinations down to smaller salons.</p>
+<p>That flexibility is the main reason it works so well for big weddings. Listings put seated capacity for the largest combined ballroom at roughly 2,200 to 2,300 guests, with complimentary on-site parking. For Diana and Azzam, the room was transformed with black linens, white roses and orchids, crystal chandeliers and a glossy white dance floor, and the columned entrance outside gave us a classic arrival portrait with their white Rolls-Royce.</p>""",
+   [2, 3]),
+  ("getting-ready", "A bright morning full of white flowers",
+   """<p>The day began at home in soft, clean window light. Diana’s shoes rested on her veil, which had Arabic calligraphy stitched into the tulle, and her bouquet of white orchids and roses was waiting nearby. Those details set the colour palette for the whole day: white, ivory and black.</p>
+<p>Her gown hung by the window before she stepped into it, and once she was dressed, the long cathedral train filled the floor. The staircase had been wrapped in white flowers and greenery, which gave us one of our favourite bridal portraits of the year.</p>""",
+   [4, 5, 6, 7, 8, 9]),
+  ("groom", "Black tuxedos, champagne and a Rolls-Royce",
+   """<p>Azzam and his groomsmen got ready in classic black tuxedos and bow ties. After the quiet details, the energy picked up fast: hands stacked in a circle, a lineup outside, and a round of champagne sprayed into the air before anyone headed to the church.</p>
+<p>A white Rolls-Royce was waiting out front. We photographed it in black and white to match the formal, monochrome feel the couple had chosen for the day.</p>""",
+   [10, 11, 12, 13, 14]),
+  ("ceremony", "A church ceremony",
+   """<p>Diana and Azzam were married in a church with a wide flight of front steps and twin towers. Inside, pews lined with white flowers led to the altar, and the polished floor reflected the whole aisle, which makes a beautiful symmetrical frame from the back of the church.</p>
+<p>Diana walked down the aisle with her train and veil trailing behind her, and Azzam had an emotional moment waiting at the front. They held hands at the altar, shared their first kiss as the clergy looked on, and left the church through a cloud of confetti thrown by their guests.</p>""",
+   [15, 16, 17, 18, 19, 20, 21, 22]),
+  ("portraits", "Lakefront portraits under a moody sky",
+   """<p>Between the ceremony and reception, we headed to the lakefront for portraits. The sky was overcast and dramatic, which kept the light soft on faces and gave the water a calm, silvery tone.</p>
+<p>A long concrete pier, a red-and-white lighthouse and a marina full of sailboats gave us several very different looks in a short time: close, tender portraits by the water, a wide embrace at the end of the pier, a few frames with the wedding party and one stormy, cinematic portrait beside the boats.</p>""",
+   [23, 24, 25, 26]),
+  ("reception", "A black-and-white ballroom reception",
+   """<p>Back at the Mississauga Convention Centre, the ballroom was dressed in black and white. Each place setting had a silver charger, a black napkin and a menu tied with a white ribbon, and long tables were lined with low white roses and candles. A tall white cake stood in front of a wall of white florals, where Azzam knelt to take Diana’s hand.</p>
+<p>The newlyweds made their grand entrance onto a glossy white dance floor, then moved straight into their first dance, surrounded by low fog and cold sparks. A dramatic dip in front of the floral backdrop and a toast at the head table followed.</p>""",
+   [27, 28, 29, 30, 1, 31, 32]),
+  ("party", "A packed dance floor",
+   """<p>With a guest list this size, we made sure to fit in one big group photo with everyone on the dance floor, shot from a raised position so every face could be seen. Then the coloured lights came on and the party took over, with Diana in the middle of her guests for the rest of the night.</p>""",
+   [33, 34]),
+ ],
+ "guide": """<h2 id="photo-guide">Mississauga Convention Centre wedding photo guide</h2>
+<p>These are the spots and timing we plan around when photographing a wedding at the Mississauga Convention Centre:</p>
+<ul class="ticks">
+<li><strong>The columned main entrance:</strong> the venue name and tall columns make a classic arrival portrait, especially with a wedding car out front.</li>
+<li><strong>The ballroom before guests arrive:</strong> ask for 10 to 15 minutes in the room once décor is finished to capture the tables, florals and chandeliers untouched.</li>
+<li><strong>The dance floor and backdrop:</strong> a white dance floor in front of a floral wall reflects light beautifully and makes first-dance photos glow.</li>
+<li><strong>Cold sparks and fog:</strong> if you plan effects for your entrance or first dance, tell your photographer the cue so we can be in position.</li>
+<li><strong>A raised spot for the group photo:</strong> with a large guest list, one full-room photo from above is the easiest way to include everyone.</li>
+<li><strong>Off-site portraits:</strong> with a church ceremony and a ballroom reception, a short stop at a park or the lakefront adds natural scenery to the gallery.</li>
+</ul>
+<p>Timeline tip: in early June the sun sets close to 9 p.m. in Mississauga, so there is plenty of daylight for portraits between the ceremony and reception. Build in travel time between the church, your portrait location and the venue, especially on a Saturday afternoon.</p>
+<h2 id="planning">Planning a Mississauga Convention Centre wedding</h2>
+<p>The Mississauga Convention Centre suits couples planning a large wedding who want one flexible room that can be fully transformed with their own décor. Venue listings put the space at about 30,000 square feet across seven divisible rooms, with seated capacity for the largest combination of roughly 2,200 to 2,300 guests and complimentary on-site parking. Listings also mention on-site ceremony options. Confirm current packages, room sizes, capacity and pricing directly with the venue.</p>
+<p>Mississauga is central to the western GTA, so the venue is a practical choice when guests are coming from Oakville, Brampton, Milton and Toronto. For more Mississauga photo locations, permit tips and planning advice, see our <a href="/mississauga-wedding-photographer/">Mississauga wedding photography guide</a>.</p>""",
+ "faq": [
+  ("Where is the Mississauga Convention Centre?",
+   "The Mississauga Convention Centre is at 75 Derry Road West, Mississauga, Ontario, L5W 1G3."),
+  ("How many guests can the Mississauga Convention Centre hold for a wedding?",
+   "Venue listings put seated capacity for the largest combined ballroom at roughly 2,200 to 2,300 guests, and the space can be divided into seven smaller rooms for more intimate weddings. Confirm current capacity with the venue when you book."),
+  ("Can you have your wedding ceremony at the Mississauga Convention Centre?",
+   "Wedding listings mention on-site ceremony options. Diana and Azzam chose a church ceremony first and held their reception at the Convention Centre, which is a common plan. Confirm current ceremony options and fees with the venue."),
+  ("Is there parking at the Mississauga Convention Centre?",
+   "Yes. Venue listings describe free on-site parking, including designated accessible parking."),
+  ("What are the best photo spots at the Mississauga Convention Centre?",
+   "The columned main entrance, the decorated ballroom before guests arrive, the dance floor in front of your floral backdrop and a raised spot for a full group photo are our favourites. Many couples also add off-site portraits at a park or the lakefront."),
+  ("Who photographed this Mississauga Convention Centre wedding?",
+   "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Mississauga, Oakville, Burlington, Niagara and the GTA."),
+ ],
+},
 ]
 
 def build_post(p, meta):
