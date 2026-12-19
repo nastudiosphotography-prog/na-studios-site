@@ -1,0 +1,233 @@
+[
+ {
+  "n": 53,
+  "file": "laylak-wedding-01-laylak-neon-sign-lounge-portrait",
+  "w": 1600,
+  "h": 1018,
+  "orient": "l"
+ },
+ {
+  "n": 1,
+  "file": "laylak-wedding-02-bride-portrait-window-light",
+  "w": 1100,
+  "h": 1592,
+  "orient": "p"
+ },
+ {
+  "n": 2,
+  "file": "laylak-wedding-03-bride-bouquet-black-and-white",
+  "w": 1100,
+  "h": 1592,
+  "orient": "p"
+ },
+ {
+  "n": 3,
+  "file": "laylak-wedding-04-red-sports-car-arrives",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 4,
+  "file": "laylak-wedding-05-groom-in-car-black-and-white",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 5,
+  "file": "laylak-wedding-06-groom-steps-out-of-car",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 6,
+  "file": "laylak-wedding-07-groom-dancing-with-family",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 8,
+  "file": "laylak-wedding-08-groom-arrives-street-celebration",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 10,
+  "file": "laylak-wedding-09-groom-meets-bride-at-door",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 11,
+  "file": "laylak-wedding-10-forehead-kiss",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 13,
+  "file": "laylak-wedding-11-couple-leaves-house",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 14,
+  "file": "laylak-wedding-12-bagpipes-and-drums-street-band",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 17,
+  "file": "laylak-wedding-13-couple-dancing-in-street",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 23,
+  "file": "laylak-wedding-14-street-celebration-wide",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 21,
+  "file": "laylak-wedding-15-bride-with-guest-pink-dress",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 26,
+  "file": "laylak-wedding-16-bride-in-car-window",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 27,
+  "file": "laylak-wedding-17-couple-in-car",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 32,
+  "file": "laylak-wedding-18-laylak-oakville-dining-room",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 28,
+  "file": "laylak-wedding-19-head-table-white-florals",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 31,
+  "file": "laylak-wedding-20-seating-chart-mirror-display",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 37,
+  "file": "laylak-wedding-21-grand-entrance-with-band",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 38,
+  "file": "laylak-wedding-22-guests-cheering-entrance",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 50,
+  "file": "laylak-wedding-23-couple-at-head-table",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 54,
+  "file": "laylak-wedding-24-couple-on-lounge-sofa",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 56,
+  "file": "laylak-wedding-25-stormy-sky-portrait",
+  "w": 1100,
+  "h": 1529,
+  "orient": "p"
+ },
+ {
+  "n": 58,
+  "file": "laylak-wedding-26-brick-wall-portrait",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 60,
+  "file": "laylak-wedding-27-wedding-rings-on-ice",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 62,
+  "file": "laylak-wedding-28-ring-exchange",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 65,
+  "file": "laylak-wedding-29-cake-cutting",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 67,
+  "file": "laylak-wedding-30-first-dance",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 70,
+  "file": "laylak-wedding-31-bride-dancing-with-guests",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 45,
+  "file": "laylak-wedding-32-groom-lifted-on-shoulders",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ },
+ {
+  "n": 79,
+  "file": "laylak-wedding-33-couple-dancing-reception",
+  "w": 1600,
+  "h": 1014,
+  "orient": "l"
+ }
+]
