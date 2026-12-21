@@ -172,6 +172,12 @@ CITIES = [
   </div>
 
   <div class="spot">
+    <p class="meta">Restaurant · Intimate receptions</p>
+    <h3>Laylak Lebanese Cuisine</h3>
+    <p>Laylak is a Lebanese restaurant at 1515 Rebecca Street in south Oakville, and a good fit for a ring exchange or a smaller reception. See a full real wedding there in our <a href="/featured-weddings/laylak-wedding-oakville-alyassar-mustafa/">Laylak Oakville wedding feature</a>.</p>
+  </div>
+
+  <div class="spot">
     <p class="meta">Indoor option</p>
     <h3>Oakville Municipal Greenhouse &amp; Conservatory</h3>
     <p>For a rain plan or a winter wedding, the town's greenhouse can be booked for photography sessions and ceremonies through a facility booking request.</p>
