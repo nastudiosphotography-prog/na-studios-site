@@ -716,6 +716,130 @@ POSTS = [
    "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Oakville, Burlington, Niagara, Mississauga and the GTA."),
  ],
 },
+{
+ "slug": "pipers-heath-wedding-milton-kate-mohamed",
+ "meta": "pipersheath_meta.json",
+ "address": "5501 Trafalgar Rd, Milton",
+ "ceremony": "Ring exchange at the reception",
+ "intro": "Kate and Mohamed’s June wedding began with a quiet first look in a leafy backyard and finished under a tunnel of sparklers at Piper’s Heath Golf Club in Milton. In between came golf cart rides across the course, portraits by an old stone barn and a lone oak tree, a grand entrance with glowing LED drums, a ring exchange and a cake cutting beside windows full of green fairways. Here is how their day unfolded, plus our photographer’s guide to getting great photos at a Piper’s Heath wedding.",
+ "guide_toc": [("photo-guide", "Piper’s Heath wedding photo guide"), ("planning", "Planning a wedding at Piper’s Heath Golf Club")],
+ "cta_img": 23,
+ "keywords": "Piper's Heath Golf Club wedding, Piper's Heath wedding photos, Milton golf course wedding, Milton wedding photographer, golf club wedding Halton, Oakville wedding photographer",
+ "title": "Piper’s Heath Milton Wedding | Kate & Mohamed | NA Studios",
+ "h1": "Kate &amp; Mohamed’s <em>Piper’s Heath</em> wedding in Milton",
+ "desc": "A summer wedding at Piper’s Heath Golf Club in Milton: a backyard first look, portraits by the stone barn and old oak, glowing LED drums and a sparkler exit.",
+ "card": "A summer golf club wedding in Milton with golf cart rides across the course, portraits by a stone barn and an old oak, LED drums and a sparkler send-off.",
+ "couple": "Kate & Mohamed",
+ "venue": "Piper’s Heath Golf Club",
+ "city": "Milton",
+ "city_page": "/mississauga-wedding-photographer/",
+ "city_page_label": "Mississauga",
+ "date_iso": "2022-06-19",
+ "date_h": "June 19, 2022",
+ "published": "2026-12-23",
+ "season": "Summer",
+ "hero": 1,
+ "venue_place": {"@type": "Place", "name": "Piper's Heath Golf Club",
+   "address": {"@type": "PostalAddress", "streetAddress": "5501 Trafalgar Road", "addressLocality": "Milton", "addressRegion": "ON", "postalCode": "L9E 0Z5", "addressCountry": "CA"}},
+ "captions": [
+  "Kate and Mohamed on a grassy hill at Piper’s Heath Golf Club in Milton under a wide summer sky",
+  "Blush bridal heels resting on a weathered wooden window frame in the backyard",
+  "The lace wedding gown and cathedral veil hanging from a wooden armoire",
+  "The bride smiling beside white shutters in soft window light",
+  "The bride in her long-sleeved lace gown holding a bouquet of blush roses and greenery by the window",
+  "The bride sharing a warm hug with a family member in a black tuxedo by the window",
+  "The first look in the backyard as the bride walks up behind the groom in his white tuxedo jacket",
+  "A long embrace during the first look under the trees",
+  "Kate and Mohamed face to face in the sunny backyard garden",
+  "The bride riding to the portrait spots on a golf cart across the course",
+  "A family portrait in front of the old stone barn at Piper’s Heath",
+  "The Piper’s Heath reception room with crystal chandeliers, round tables and tall windows",
+  "A centrepiece of pink roses and dahlias on a white table setting with silver chargers",
+  "A three-tier buttercream wedding cake with blush roses in front of the window",
+  "A black “Your seat awaits” seating chart sign on an easel",
+  "The banquet room set for dinner, with navy chairs and windows looking out over the course",
+  "A mirrored reflection portrait of the couple framed by red barn boards and blue sky",
+  "Kate and Mohamed embracing in front of the weathered wooden barn doors",
+  "Family helping the bride with her gown beside the golf carts and the barn",
+  "The couple walking out of the tall grass on the course",
+  "A golf cart carrying the newlyweds across a wooden bridge on the cart path, in black and white",
+  "A close portrait with the veil wrapped around the couple",
+  "Kate and Mohamed under the branches of a huge old oak tree on the golf course",
+  "The lace back of the gown on the green as the couple share a quiet moment",
+  "Holding hands in front of a wall of tall reeds",
+  "The grand entrance into the reception, led by drummers with glowing LED drums",
+  "The couple dancing in a circle of LED drummers under the crystal chandelier",
+  "The groom lifted onto guests’ shoulders on the dance floor",
+  "A slow dance on the wooden dance floor beneath the chandeliers",
+  "A guest giving a speech by the window with flowers and the course behind him",
+  "The groom sliding the ring onto the bride’s finger beside the cake table",
+  "Cutting the wedding cake together in front of the head table",
+  "A twilight portrait by the pond with a glowing lantern in the foreground",
+  "A sparkler send-off as the newlyweds dance through a tunnel of guests, in black and white",
+ ],
+ "chapters": [
+  ("venue", "Why Piper’s Heath works for a Milton wedding",
+   """<p>Piper’s Heath Golf Club sits at 5501 Trafalgar Road in Milton, close to the Oakville and Mississauga borders. It is a public 18-hole course designed by Graham Cooke and opened in 2007, and its clubhouse doubles as a wedding venue: one banquet room, crystal chandeliers and tall windows that look straight out over the fairways.</p>
+<p>For Kate and Mohamed, that meant a bright reception room with round tables, navy chairs and blush florals, plus a whole golf course of portrait locations a short cart ride away: an old stone barn, open fairways, tall grass and reeds, a wooden bridge and a pond.</p>""",
+   [12, 16]),
+  ("getting-ready", "Getting ready at home",
+   """<p>The morning started at the house. We photographed the blush heels on an old wooden window frame in the backyard and the long-sleeved lace gown hanging from a wooden armoire with the veil draped beside it.</p>
+<p>The bride got ready in soft light beside white shutters, then stepped into her gown and picked up a bouquet of blush roses, ranunculus and greenery for her first portraits by the window.</p>""",
+   [2, 3, 4, 5]),
+  ("first-look", "A first look in the backyard",
+   """<p>Before leaving the house there was a long, emotional hug with family by the window. Then it was the groom’s turn: Mohamed waited in the backyard in his white tuxedo jacket while Kate walked up behind him under the trees.</p>
+<p>The reveal turned into a long embrace, and a few quiet minutes in the garden gave us relaxed portraits of the two of them before the day got busy.</p>""",
+   [6, 7, 8, 9]),
+  ("arrival", "Golf carts and the stone barn",
+   """<p>At Piper’s Heath, golf carts took the couple and their families out onto the course. Our first stop was the old stone barn, where its fieldstone walls and grey barn boards made a calm, neutral backdrop for family portraits.</p>""",
+   [10, 11]),
+  ("details", "Reception details",
+   """<p>Inside, the room was ready before guests arrived: pink rose and dahlia centrepieces, silver chargers, a three-tier buttercream cake with blush roses in front of the window and a black “Your seat awaits” seating chart by the entrance. We always ask for a few minutes here before the doors open.</p>""",
+   [13, 14, 15]),
+  ("portraits", "Portraits across the golf course",
+   """<p>The course gave us a different look every few minutes. We started at the barn, with a mirrored reflection shot and a close portrait against the weathered wooden doors, while family helped with the long lace train beside the golf carts.</p>
+<p>From there we moved into the tall grass, across a wooden bridge on the cart path and up a grassy hill under a big, broken-cloud sky. A huge old oak tree stands alone on the course, and it made one of our favourite frames of the day, before we finished in front of a wall of tall reeds.</p>""",
+   [17, 19, 18, 20, 21, 22, 1, 23, 24, 25]),
+  ("reception", "A grand entrance with LED drums",
+   """<p>The reception opened with a grand entrance led by drummers playing glowing LED drums. The drummers circled the couple on the dance floor under the crystal chandelier while guests clapped and filmed, and before long the groom was lifted up onto his friends’ shoulders.</p>""",
+   [26, 27, 28]),
+  ("dinner", "A slow dance and speeches",
+   """<p>Once the room settled, Kate and Mohamed shared a slow dance on the wooden dance floor. Speeches followed from beside the windows, with flowers in the foreground and the green course glowing behind each speaker.</p>""",
+   [29, 30]),
+  ("rings", "Rings and cake",
+   """<p>Later in the evening, the couple exchanged rings beside the cake table, with a family member holding the ring boxes on a silver tray. Then came the cake cutting, side by side in front of the head table and the window light.</p>""",
+   [31, 32]),
+  ("evening", "Twilight and sparklers",
+   """<p>As the sun went down, we stepped out to the pond for a twilight portrait with a lantern glowing in the foreground. The night ended outside the clubhouse with a sparkler send-off, the newlyweds dancing through a tunnel of guests.</p>""",
+   [33, 34]),
+ ],
+ "guide": """<h2 id="photo-guide">Piper’s Heath wedding photo guide</h2>
+<p>These are the spots we plan around when photographing a wedding at Piper’s Heath Golf Club:</p>
+<ul class="ticks">
+<li><strong>The old stone barn:</strong> fieldstone walls and weathered barn doors give a neutral, textured backdrop that works for large family groups and close couple portraits alike.</li>
+<li><strong>The lone oak tree:</strong> a huge old oak stands on its own on the course. Shoot it wide to show its scale, then come in close under the branches.</li>
+<li><strong>Tall grass and reeds:</strong> the long grass and reeds along the course add soft texture and movement to portraits, especially later in the afternoon.</li>
+<li><strong>Cart paths and bridges:</strong> a golf cart on the winding path or the wooden bridge makes a fun, story-telling frame, and the carts are the fastest way between spots.</li>
+<li><strong>The pond at twilight:</strong> after sunset, the pond reflects the evening sky. Plan five minutes outside between dinner and dancing.</li>
+<li><strong>The banquet room windows:</strong> tall windows bring in soft light for speeches, the ring exchange and the cake cutting, with the course visible behind.</li>
+</ul>
+<p>Timeline tip: in late June the sun sets close to 9 p.m. in Milton, so you have plenty of daylight for portraits on the course. Build in time for cart rides between locations, and ask the venue which parts of the course you can use while golfers are playing.</p>
+<h2 id="planning">Planning a wedding at Piper’s Heath Golf Club</h2>
+<p>Piper’s Heath is at 5501 Trafalgar Road in Milton, a short drive from Oakville and Mississauga. Wedding listings describe a single banquet room for up to 180 guests, exclusive use of the clubhouse and its patio for weddings, a private garden with a gazebo for ceremonies and a tent option as a rain backup. Packages, minimums and pricing change, so contact the venue directly to confirm details for your date.</p>
+<p>For more photo locations and planning advice nearby, see our <a href="/oakville-wedding-photographer/">Oakville wedding photography guide</a> and <a href="/mississauga-wedding-photographer/">Mississauga wedding photography guide</a>.</p>""",
+ "faq": [
+  ("Where is Piper’s Heath Golf Club?",
+   "Piper’s Heath Golf Club is at 5501 Trafalgar Road, Milton, Ontario L9E 0Z5, close to the Oakville and Mississauga borders."),
+  ("How many guests can Piper’s Heath hold for a wedding?",
+   "Wedding listings for Piper’s Heath describe one banquet room for up to 180 guests. Contact the venue directly to confirm capacity, minimums and pricing for your date."),
+  ("What are the best photo spots at Piper’s Heath Golf Club?",
+   "Our favourites are the old stone barn and its weathered doors, the lone oak tree on the course, the tall grass and reeds, the wooden bridge on the cart path and the pond at twilight."),
+  ("Can you use golf carts for wedding photos at Piper’s Heath?",
+   "Yes. Kate and Mohamed and their families rode golf carts between portrait spots on the course. Ask the venue how carts are arranged for your wedding and which areas are available."),
+  ("Who photographed this Piper’s Heath wedding?",
+   "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Milton, Oakville, Mississauga, Burlington, Niagara and the GTA."),
+ ],
+},
 ]
 
 def build_post(p, meta):
@@ -828,7 +952,7 @@ def build_post(p, meta):
   <p class="eyebrow">Keep exploring</p>
   <ul>
     <li><a href="/featured-weddings/">More featured weddings</a></li>
-    <li><a href="{p['city_page']}">{esc(p['city'])} wedding photographer</a></li>
+    <li><a href="{p['city_page']}">{esc(p.get('city_page_label', p['city']))} wedding photographer</a></li>
     <li><a href="/oakville-wedding-photographer/">Oakville wedding photographer</a></li>
     <li><a href="/niagara-wedding-photographer/">Niagara wedding photographer</a></li>
   </ul>
