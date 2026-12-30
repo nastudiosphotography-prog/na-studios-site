@@ -840,6 +840,128 @@ POSTS = [
    "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Milton, Oakville, Mississauga, Burlington, Niagara and the GTA."),
  ],
 },
+{
+ "slug": "mississauga-wedding-rinad-jafar",
+ "meta": "rinadjafar_meta.json",
+ "address": "5165 Dixie Rd, Mississauga",
+ "ceremony": "Not shown in this feature",
+ "intro": "Rinad and Jafar’s fall wedding in Mississauga moved from a white baby grand piano and a quiet first look in an empty ballroom to dramatic portraits on marble staircases, then back for a foggy grand entrance, drums, a sword cake cutting and a dance floor that stayed full late into the night. Here is how their day unfolded, plus our photographer’s tips for a ballroom wedding in Mississauga.",
+ "guide_toc": [("photo-guide", "Mississauga ballroom wedding photo guide"), ("planning", "Planning a ballroom wedding in Mississauga")],
+ "cta_img": 31,
+ "keywords": "Mississauga wedding, Mississauga wedding photos, Mississauga ballroom wedding, Mississauga wedding photographer, banquet hall wedding Mississauga, fall wedding Mississauga",
+ "title": "Mississauga Ballroom Wedding | Rinad & Jafar | NA Studios",
+ "h1": "Rinad &amp; Jafar’s <em>Mississauga</em> ballroom wedding",
+ "desc": "A fall ballroom wedding in Mississauga: a first look in the empty hall, portraits by a vault door, a foggy grand entrance, live drums and a packed dance floor.",
+ "card": "A fall ballroom wedding in Mississauga with a first look in the empty hall, portraits on marble staircases and a grand entrance through the fog.",
+ "headline": "Rinad & Jafar's Ballroom Wedding in Mississauga",
+ "gallery_name": "Mississauga ballroom wedding photos – Rinad & Jafar",
+ "crumb": "Rinad & Jafar, Mississauga",
+ "crumb_schema": "Mississauga Wedding – Rinad & Jafar",
+ "faq_h": "Mississauga ballroom wedding <em>FAQ</em>",
+ "cta_h": "Planning a <em>Mississauga</em> wedding?",
+ "cta_p": "We know the light, the timelines and the best photo spots in Mississauga’s ballrooms and banquet halls. Send us your date and we’ll reply with availability and a full collections guide.",
+ "card_title": "Rinad & Jafar · Mississauga",
+ "card_venue": "Ballroom wedding",
+ "couple": "Rinad & Jafar",
+ "venue": "Hillm Venues",
+ "city": "Mississauga",
+ "city_page": "/mississauga-wedding-photographer/",
+ "date_iso": "2025-10-19",
+ "date_h": "October 19, 2025",
+ "published": "2026-12-29",
+ "season": "Fall",
+ "hero": 1,
+ "venue_place": {"@type": "Place", "name": "Hillm Venues",
+   "address": {"@type": "PostalAddress", "streetAddress": "5165 Dixie Road", "addressLocality": "Mississauga", "addressRegion": "ON", "postalCode": "L4W 4G1", "addressCountry": "CA"}},
+ "captions": [
+  "Rinad and Jafar on a sweeping staircase with a carved wooden railing, the bridal train spread across the steps",
+  "The wedding gown hanging beside a white baby grand piano and a bouquet of white flowers",
+  "Two wedding rings resting on the keys of the white piano",
+  "Pearl-strap bridal shoes with crystal details, close up",
+  "The bride’s lipstick being applied during wedding makeup",
+  "The groom adjusting his cuffs in a black tuxedo with satin lapels",
+  "The bride putting on her earrings in front of a mirror, wearing a tiara",
+  "The groom smiling down at an open wooden ring box",
+  "The groom waiting with his back turned in the empty ballroom before the first look",
+  "The bride walking toward the groom across the ballroom in her beaded gown",
+  "The first look: the groom turns as the bride reaches out to him",
+  "A warm hug between the newlyweds after the first look",
+  "The couple face to face beneath the ballroom’s ceiling of white light strips",
+  "A portrait framed by crystal chandeliers above a gilded staircase",
+  "The couple silhouetted in a glowing round vault doorway",
+  "The bride and groom posed in front of a red-lit round vault door",
+  "The bride walking up a long marble staircase, her train trailing behind",
+  "A close embrace against a black background, cheek to cheek",
+  "The newlyweds holding hands on the staircase as they look back toward the camera",
+  "The couple walking down a city street lined with flags, in black and white",
+  "The head table stage with tall white pillars, white florals and candles",
+  "The ballroom set for the reception with white linens, floral centrepieces and a draped light ceiling",
+  "A tiered cupcake stand surrounded by white roses",
+  "The couple standing beside the seating chart, the white piano and white florals",
+  "The grand entrance through low fog and spotlights",
+  "A drummer in a red sash and checkered headscarf playing a hand drum among the guests",
+  "The bride and groom dancing as drummers play around them",
+  "The bride dancing in a circle of guests on a crowded dance floor",
+  "The newlyweds seated on a white sofa at the head table between floral pillars",
+  "Cutting the tall white wedding cake together with a sword",
+  "The first dance in a cloud of fog, with sparklers and florals behind",
+  "The first dance seen from below the ballroom’s crystal chandelier",
+  "The bride dancing with friends, laughing on the dance floor",
+ ],
+ "chapters": [
+  ("venue", "A ballroom wedding in Mississauga",
+   """<p>Rinad and Jafar celebrated at Hillm Venues on Dixie Road in Mississauga, an event venue near Dixie and Eglinton, minutes from Highway 401. Its listing describes a Las Vegas-inspired grand ballroom for roughly 100 to 500 guests, smaller rooms for more intimate events, and catering from the chefs of its own restaurant.</p>
+<p>In the photos, the ballroom’s signature is its ceiling: rows of white light strips and draped ribbons that gather toward a crystal chandelier, above round tables dressed in white. For this wedding, the head table sat on a stage of tall white pillars and white florals, with a white baby grand piano set near the entrance.</p>""",
+   [22, 21]),
+  ("getting-ready", "Getting ready by the white piano",
+   """<p>The day began with details. The gown hung beside the white baby grand piano, the rings rested on its keys, and the pearl-strap bridal shoes waited nearby. The bride finished her makeup and put on her earrings and tiara at the mirror, while the groom fixed his cuffs and checked the ring box one last time.</p>""",
+   [2, 3, 4, 5, 6, 7, 8]),
+  ("first-look", "A first look in the empty ballroom",
+   """<p>Before any guests arrived, the groom waited with his back turned in the middle of the empty ballroom. The bride walked across the floor toward him, reached out, and he turned around to a big smile and a long hug. Having the room to themselves made the moment calm and unhurried, and it gave us a clean, bright backdrop under the light-strip ceiling.</p>""",
+   [9, 10, 11, 12, 13]),
+  ("portraits", "Portraits on marble staircases",
+   """<p>For portraits we went somewhere completely different: a heritage building with marble staircases, gilded railings, crystal chandeliers and a round steel vault door. The warm, low light let us build moody, cinematic frames, from the couple on a sweeping staircase to a silhouette in the glowing vault doorway and a close embrace against a black background.</p>
+<p>We finished with a walk down a city street lined with flags, photographed in black and white.</p>""",
+   [1, 14, 15, 16, 17, 18, 19, 20]),
+  ("details", "Reception details",
+   """<p>Back in Mississauga, the reception details were all in white: tall pillars and florals across the head table stage, floating candles along its front, a cupcake tower wrapped in white roses, and a seating chart beside the piano where the couple paused for a photo before the doors opened.</p>""",
+   [23, 24]),
+  ("entrance", "A grand entrance through the fog",
+   """<p>Rinad and Jafar walked in through a carpet of low fog with spotlights sweeping the room. Drummers met them on the dance floor, and within minutes the couple were dancing in the middle of a circle of family and friends.</p>""",
+   [25, 26, 27, 28]),
+  ("cake", "Head table, cake and first dance",
+   """<p>Between sets of dancing, the newlyweds took their seats on a white sofa at the head table. They cut the tall white cake together with a sword, then shared their first dance surrounded by fog, sparklers and florals, under the ballroom’s crystal chandelier.</p>""",
+   [29, 30, 31, 32]),
+  ("party", "Dancing into the night",
+   """<p>The dance floor stayed full long after the first dance, with the bride laughing and dancing alongside her friends until the end of the night.</p>""",
+   [33]),
+ ],
+ "guide": """<h2 id="photo-guide">Mississauga ballroom wedding photo guide</h2>
+<p>These are the things we plan around when photographing a ballroom wedding in Mississauga:</p>
+<ul class="ticks">
+<li><strong>Use the empty room:</strong> a first look in the ballroom before guests arrive gives you privacy, clean backgrounds and time to enjoy it.</li>
+<li><strong>Photograph the décor first:</strong> ask for a few minutes once the head table, centrepieces and florals are finished, before the doors open.</li>
+<li><strong>Plan for fog and spotlights:</strong> low fog and moving lights look incredible for the entrance and first dance. Let your photographer know when they will start so we can position for them.</li>
+<li><strong>Build in a portrait location:</strong> if your hall is mostly interior, a short drive to a heritage building, garden or city street adds variety to your gallery.</li>
+<li><strong>Keep the details together:</strong> gather the gown, shoes, rings and jewellery in one spot so the detail photos are fast and consistent.</li>
+</ul>
+<p>Timeline tip: in mid-October the sun sets around 6:30 p.m. in Mississauga, so plan outdoor portraits for the afternoon and save the evening for indoor lighting, fog and the dance floor.</p>
+<h2 id="planning">Planning a ballroom wedding in Mississauga</h2>
+<p>Mississauga has a large choice of banquet halls and ballrooms, many of them close to Highway 401 and Pearson Airport, which makes travel easy for out-of-town guests. When you tour, ask about capacity for your guest count, in-house catering and décor packages, and whether fog machines, sparklers or live drums are allowed in the room.</p>
+<p>For more Mississauga photo locations, permit tips and planning advice, see our <a href="/mississauga-wedding-photographer/">Mississauga wedding photography guide</a>.</p>""",
+ "faq": [
+  ("Where was Rinad and Jafar’s wedding reception?",
+   "Their reception was held at Hillm Venues, 5165 Dixie Road in Mississauga, Ontario, near Dixie Road and Eglinton Avenue."),
+  ("Where can we do a first look at a Mississauga banquet hall?",
+   "The ballroom itself works well before guests arrive. Rinad and Jafar had their first look in the empty hall, which gave them privacy and a clean, bright backdrop."),
+  ("Do fog and spotlights work for wedding photos?",
+   "Yes. Low fog and moving spotlights made Rinad and Jafar’s grand entrance and first dance some of the most dramatic photos of the day. Tell your photographer when they will start so we can be in position."),
+  ("When is the best time for outdoor portraits at a fall Mississauga wedding?",
+   "In mid-October the sun sets around 6:30 p.m., so plan outdoor portraits for the afternoon and keep the evening for indoor reception photos."),
+  ("Who photographed this Mississauga wedding?",
+   "This wedding was photographed by NA Studios, led by Amer Nabulsi, a wedding photographer serving Mississauga, Oakville, Burlington, Niagara and the GTA."),
+ ],
+},
 ]
 
 def build_post(p, meta):
@@ -875,7 +997,7 @@ def build_post(p, meta):
 
     schema = {"@context": "https://schema.org", "@graph": [
       {"@type": "BlogPosting", "@id": url + "#article", "mainEntityOfPage": url,
-       "headline": f"{p['couple']}'s {p['venue']} Wedding in {p['city']}",
+       "headline": p.get("headline", f"{p['couple']}'s {p['venue']} Wedding in {p['city']}"),
        "description": p["desc"], "datePublished": p["published"], "dateModified": p["published"],
        "inLanguage": "en-CA", "image": [hero["url"]] + [m["url"] for m in imgs[1:6]],
        "author": {"@type": "Person", "name": "Amer Nabulsi", "jobTitle": "Wedding Photographer", "worksFor": {"@id": DOMAIN + "/#business"}},
@@ -884,14 +1006,14 @@ def build_post(p, meta):
        "contentLocation": p["venue_place"],
        "keywords": p.get("keywords", f"{p['venue']} wedding, {p['venue']} wedding photos, {p['city']} wedding photographer"),
        "articleSection": "Featured Weddings"},
-      {"@type": "ImageGallery", "@id": url + "#gallery", "name": f"{p['venue']} wedding photos – {p['couple']}",
+      {"@type": "ImageGallery", "@id": url + "#gallery", "name": p.get("gallery_name", f"{p['venue']} wedding photos – {p['couple']}"),
        "associatedMedia": [{"@type": "ImageObject", "contentUrl": m["url"], "caption": m["cap"], "width": m["w"], "height": m["h"],
                             "creator": {"@type": "Organization", "name": "NA Studios"}, "copyrightHolder": {"@type": "Organization", "name": "NA Studios"},
                             "creditText": "NA Studios", "contentLocation": p["venue_place"]} for m in imgs]},
       {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
         {"@type": "ListItem", "position": 2, "name": "Featured Weddings", "item": DOMAIN + "/featured-weddings/"},
-        {"@type": "ListItem", "position": 3, "name": f"{p['venue']} Wedding – {p['couple']}", "item": url}]},
+        {"@type": "ListItem", "position": 3, "name": p.get("crumb_schema", f"{p['venue']} Wedding – {p['couple']}"), "item": url}]},
       {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]},
     ]}
 
@@ -903,7 +1025,7 @@ def build_post(p, meta):
 <section class="loc-hero post-hero" aria-labelledby="page-title">
   <img src="img/{hero['file']}.webp" srcset="img/{hero['file']}-800.webp 800w, img/{hero['file']}.webp {hero['w']}w" sizes="100vw" width="{hero['w']}" height="{hero['h']}" fetchpriority="high" alt="{esc(hero['cap'])}">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/featured-weddings/">Featured Weddings</a></li><li aria-current="page">{esc(p['venue'])}</li></ol></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/featured-weddings/">Featured Weddings</a></li><li aria-current="page">{esc(p.get('crumb', p['venue']))}</li></ol></nav>
     <p class="eyebrow" style="color:#ebe3d6">Featured wedding · {esc(p['city'])}, Ontario</p>
     <h1 id="page-title">{p['h1']}</h1>
     <div class="meta-strip"><span>{esc(p['venue'])}</span><span>{esc(p['city'])}, ON</span><span><time datetime="{p['date_iso']}">{p['date_h']}</time></span><span>Photography: NA Studios</span></div>
@@ -933,7 +1055,7 @@ def build_post(p, meta):
 <section class="faq" aria-labelledby="faq-title">
   <div class="read">
     <p class="eyebrow">Questions couples ask</p>
-    <h2 id="faq-title">{esc(p['venue'])} wedding <em>FAQ</em></h2>
+    <h2 id="faq-title">{p.get('faq_h', esc(p['venue']) + ' wedding <em>FAQ</em>')}</h2>
     {faq_html}
   </div>
 </section>
@@ -942,8 +1064,8 @@ def build_post(p, meta):
   <img src="img/{imgs[p['cta_img']-1]['file']}-800.webp" alt="" width="800" loading="lazy">
   <div class="wrap">
     <p class="eyebrow" style="color:#b0916a">Now booking 2026 · 2027</p>
-    <h2 id="cta-title">Getting married at <em>{esc(p['venue'])}</em>?</h2>
-    <p>We know the light, the timeline and the best photo spots at {esc(p['venue'])}. Send us your date and we’ll reply with availability and a full collections guide.</p>
+    <h2 id="cta-title">{p.get('cta_h', 'Getting married at <em>' + esc(p['venue']) + '</em>?')}</h2>
+    <p>{p.get('cta_p', 'We know the light, the timeline and the best photo spots at ' + esc(p['venue']) + '. Send us your date and we’ll reply with availability and a full collections guide.')}</p>
     <a class="btn btn-light" href="/#contact">Check your date &rarr;</a>
   </div>
 </section>
@@ -964,7 +1086,7 @@ def build_post(p, meta):
 """
     d = os.path.join(SITE, "featured-weddings", slug)
     open(os.path.join(d, "index.html"), "w").write(page)
-    return dict(slug=slug, url=url, hero=hero, title=f"{p['couple']} · {p['venue']}", card=p["card"], venue=p["venue"], city=p["city"], date_h=p["date_h"], published=p["published"])
+    return dict(slug=slug, url=url, hero=hero, title=p.get("card_title", f"{p['couple']} · {p['venue']}"), card=p["card"], venue=p.get("card_venue", p["venue"]), city=p["city"], date_h=p["date_h"], published=p["published"])
 
 def build_index(cards):
     url = f"{DOMAIN}/featured-weddings/"
